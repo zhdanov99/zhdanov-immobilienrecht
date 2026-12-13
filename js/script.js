@@ -39,7 +39,7 @@
   var form = document.getElementById("kontakt-form");
   var note = document.getElementById("form-note");
   var submitBtn = form ? form.querySelector('button[type="submit"]') : null;
-  var KANZLEI_EMAIL = "mz@zhdanov-kanzlei.de";
+  var KANZLEI_EMAIL = "office@zhdanov-kanzlei.de";
   var FORMSUBMIT_ENDPOINT = "https://formsubmit.co/ajax/" + KANZLEI_EMAIL;
 
   if (form && note) {
