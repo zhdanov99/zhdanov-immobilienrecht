@@ -677,6 +677,7 @@ textarea { resize: vertical; }
   align-items: center;
   font-size: 0.86rem;
 }
+.footer-inner p { margin: 0; }
 .footer-nav a {
   color: var(--text);
   margin-left: 20px;
