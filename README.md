@@ -1,61 +1,26 @@
-# Website Zhdanov Kanzlei – Rechtsanwaltskanzlei für Immobilienrecht
+# Website Zhdanov Kanzlei
 
-Statische Landingpage (HTML/CSS/JS, keine Build-Tools, kein Backend nötig).
+Statische Website auf GitHub Pages (Branch `main`), Adresse: zhdanov-kanzlei.de.
 
-## Struktur
+## Texte und Seiten ändern
 
-- `index.html` – Startseite (Hero, Leistungen, Über uns / Über den Gründer, Warum diese Kanzlei, Kontakt)
-- `impressum.html` – Impressum
-- `datenschutz.html` – Datenschutzerklärung
-- `css/styles.css` – Styles
-- `js/script.js` – Mobiles Menü, Kontaktformular
-- `img/` – Logo und Fotos (siehe unten)
+Die 28 Seiten (7 Seiten in 4 Sprachen) werden erzeugt, bitte nicht die HTML-Dateien selbst ändern:
 
-## Lokal ansehen
+1. Texte in `_src/texte.py`, Aufbau der Seiten in `_src/bau.py`, Gestaltung in `css/site.css`, Verhalten in `js/site.js`.
+2. `python _src/bau.py` ausführen (nur Python, keine weiteren Pakete).
+3. Lokal ansehen: `python -m http.server 8000`, dann `http://localhost:8000`.
 
-Da keine externen Abhängigkeiten verwendet werden, reicht ein einfacher lokaler Server:
-
-```bash
-python3 -m http.server 8000
-```
-
-Danach im Browser `http://localhost:8000` öffnen.
-
-## Deployment
-
-Die Seite besteht nur aus statischen Dateien und kann direkt auf jedem
-Webspace, GitHub Pages, Netlify oder Vercel gehostet werden – einfach den
-gesamten Ordner hochladen.
-
-## Vor dem Livegang bitte noch ergänzen
-
-Im Text mit <span class="placeholder">gelb markierte</span> Stellen in
-`impressum.html` und `datenschutz.html` enthalten Platzhalter, die aus
-rechtlichen Gründen durch die tatsächlichen Angaben ersetzt werden müssen:
-
-- USt-IdNr. (falls vorhanden)
-- Zuständige Rechtsanwaltskammer (Adresse bitte bestätigen)
-- Angaben zur Berufshaftpflichtversicherung (gesetzlich vorgeschrieben, § 51 BRAO)
-- Hosting-Provider in der Datenschutzerklärung, sobald das Hosting feststeht
-
-## Logo und Fotos
-
-- `img/logo-zhdanov-kanzlei.png` – vollständiges Logo (Waage-Icon + Schriftzug
-  + Slogan), navyfarben mit transparentem Hintergrund. Wird groß am Anfang
-  des Abschnitts "Über uns" gezeigt.
-- `img/logo-mark-light.png` – nur das Waage-Icon, in Gold auf transparentem
-  Hintergrund, für den dunklen Header/Footer. Beide Dateien wurden aus der
-  Original-Logodatei freigestellt (Weiß zu Transparenz) und farblich
-  angepasst, siehe Commit-Historie für das verwendete Skript.
-- `img/kanzlei-empfang.jpg` – Empfangsfoto der Kanzlei, im Abschnitt
-  "Die Zhdanov Kanzlei" (`.about-photo`).
-- `img/michael-zhdanov.jpg` – Porträtfoto von Rechtsanwalt Michael Zhdanov,
-  im Abschnitt "Über den Gründer" (`.about-portrait`).
+Von Hand gepflegt werden `impressum.html` und `datenschutz.html` (mit `css/styles.css`, Sprachauswahl über Transable).
 
 ## Kontaktformular
 
-Das Formular verwendet bewusst keinen Server: Beim Absenden öffnet es einen
-`mailto:`-Link mit vorausgefüllter Nachricht im E-Mail-Programm des
-Besuchers. Für eine serverseitige Zustellung (z. B. über einen Formular-Dienst
-wie Formspree oder ein eigenes Backend) müsste `js/script.js` entsprechend
-angepasst werden.
+Versand über FormSubmit an office@zhdanov-kanzlei.de. Die Adresse muss dort einmalig über den Link in der
+ersten E-Mail von FormSubmit bestätigt werden.
+
+## Bilder
+
+Quellen und Lizenzen stehen im Impressum unter "Bildnachweis".
+
+## Frühere Fassungen
+
+Tags `live-2026-12-14` und `live-2026-12-22-abend`.

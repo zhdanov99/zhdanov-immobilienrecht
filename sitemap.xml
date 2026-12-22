@@ -1,33 +1,205 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zhdanov-kanzlei.de/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/"/>
   </url>
   <url>
-    <loc>https://zhdanov-kanzlei.de/en.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://zhdanov-kanzlei.de/rechtsgebiete/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/rechtsgebiete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/napravleniya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/areas/"/>
   </url>
   <url>
-    <loc>https://zhdanov-kanzlei.de/ru.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://zhdanov-kanzlei.de/team/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/komanda/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/equipa/"/>
   </url>
   <url>
-    <loc>https://zhdanov-kanzlei.de/pt.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://zhdanov-kanzlei.de/bewertungen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/bewertungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/otzyvy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/avaliacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/publikationen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/publikationen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/publikatsii/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/publicacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/karriere/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/karriere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/careers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/karera/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/carreira/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/contacto/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/practice-areas/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/rechtsgebiete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/napravleniya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/areas/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/team/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/komanda/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/equipa/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/reviews/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/bewertungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/otzyvy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/avaliacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/publikationen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/publikatsii/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/publicacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/careers/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/karriere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/careers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/karera/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/carreira/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/contacto/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/napravleniya/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/rechtsgebiete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/napravleniya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/areas/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/komanda/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/komanda/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/equipa/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/otzyvy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/bewertungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/otzyvy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/avaliacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/publikatsii/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/publikationen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/publikatsii/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/publicacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/karera/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/karriere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/careers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/karera/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/carreira/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/ru/kontakty/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/contacto/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/areas/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/rechtsgebiete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/napravleniya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/areas/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/equipa/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/komanda/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/equipa/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/avaliacoes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/bewertungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/otzyvy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/avaliacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/publicacoes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/publikationen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/publikatsii/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/publicacoes/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/carreira/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/karriere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/careers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/karera/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/carreira/"/>
+  </url>
+  <url>
+    <loc>https://zhdanov-kanzlei.de/pt/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt/contacto/"/>
   </url>
   <url>
     <loc>https://zhdanov-kanzlei.de/impressum.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://zhdanov-kanzlei.de/datenschutz.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>
