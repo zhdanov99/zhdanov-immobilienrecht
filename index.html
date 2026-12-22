@@ -9,6 +9,8 @@
 <meta name="theme-color" content="#0b4c97">
 <link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/">
 <link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en.html">
+<link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru.html">
+<link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt.html">
 <link rel="alternate" hreflang="x-default" href="https://zhdanov-kanzlei.de/">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
@@ -71,7 +73,7 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 .head-tel svg{width:18px;height:18px}
 .head-tel:hover{text-decoration:underline;text-underline-offset:.3em}
 .lang{color:inherit;text-decoration:none;font-weight:600;font-size:.975rem;min-width:44px;min-height:44px;display:inline-grid;place-items:center;border-radius:3px}
-.lang:hover{text-decoration:underline;text-underline-offset:.3em}
+.lang{background:transparent;border:1px solid currentColor;font-family:inherit;padding:0 4px;max-width:66px}.lang option{color:#031c48;background:white}.lang:hover{text-decoration:underline;text-underline-offset:.3em}
 .head .wrap .lang{margin-left:-6px;margin-right:-6px}
 .menu-btn{display:grid;place-items:center;width:48px;height:48px;margin-right:-12px;background:none;border:0;color:inherit}
 .menu-btn svg{width:28px;height:28px}
@@ -136,7 +138,7 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 .portrait img{width:100%;height:100%;object-fit:cover}
 .person h3{font-size:clamp(1.5rem,1.3rem + .9vw,2rem)}
 .person .role{color:var(--blue);font-weight:600;margin-top:4px}
-.person>:nth-child(n+3){grid-column:1/-1}
+.experience h4{margin:0 0 12px;font-size:1rem;color:var(--navy)}.person>:nth-child(n+3){grid-column:1/-1}
 .person .bio{margin-top:22px}
 .person dl{margin-top:18px;border-top:1px solid var(--line)}
 .person dl div{padding:12px 0;border-bottom:1px solid var(--line)}
@@ -342,7 +344,7 @@ form .btn{width:100%;margin-top:22px}
       <a href="#rechtsgebiete">Rechtsgebiete</a><a href="#team">Team</a><a href="#bewertungen">Bewertungen</a><a href="#artikel">Artikel</a><a href="#karriere">Karriere</a><a href="#kontakt">Kontakt</a>
     </nav>
     <a class="head-tel" href="tel:+493070012509"><svg aria-hidden="true"><use href="#i-tel"/></svg>030 7001 2509</a>
-    <a class="lang" href="en.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+    <select class="lang" aria-label="Sprache"><option value="/" selected>DE</option><option value="en.html">EN</option><option value="ru.html">RU</option><option value="pt.html">PT</option></select><noscript><a href="/" hreflang="de">DE</a> <a href="en.html" hreflang="en">EN</a> <a href="ru.html" hreflang="ru">RU</a> <a href="pt.html" hreflang="pt">PT</a></noscript>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen">
       <svg class="bars" viewBox="0 0 28 28" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h22M3 14h22M3 20h22"/></svg>
       <svg class="x" viewBox="0 0 28 28" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 16 16M22 6 6 22"/></svg>
@@ -366,7 +368,7 @@ form .btn{width:100%;margin-top:22px}
   <div class="wrap hero-copy">
     <h1>Ihre Anwälte für Immobilienrecht in&nbsp;Berlin</h1>
     <div class="hero-low">
-      <p class="sub">Wir vertreten Eigentümer, Vermieter, Mieter, Käufer und Investoren<span class="long">, außergerichtlich und vor Gericht</span>.</p>
+      <p class="sub">Wir beraten und vertreten Eigentümer, Immobilienunternehmen, Vermieter, Mieter und Investoren – außergerichtlich und vor Gericht.</p><p class="langs">Persönlich. Wirtschaftlich fundiert. Lösungsorientiert.</p>
       <p class="langs"><span class="pre">Wir sprechen </span>Deutsch, <span lang="en">English</span>, <span lang="ru">Русский</span>, <span lang="pt">Português</span></p>
       <div class="acts" id="hero-acts">
         <a class="btn btn-white" href="#kontakt">Anliegen schildern</a>
@@ -409,35 +411,35 @@ form .btn{width:100%;margin-top:22px}
 
 <section class="section mist" id="team">
   <div class="wrap">
-    <h2>Wer Sie vertritt</h2>
-    <p class="lead">Wir beraten klar und wirtschaftlich durchdacht und setzen Ihre Interessen mit dem nötigen Nachdruck durch.</p>
+    <h2>Anwaltliche Expertise. Unternehmerisches Verständnis.</h2>
+    <p class="lead">Ihr Team für Immobilienrecht, Mietrecht und Wohnungseigentumsrecht.</p>
     <div class="people">
       <article class="person" id="zhdanov">
         <div class="portrait"><img src="img/michael-zhdanov.webp" width="800" height="800" alt="Porträt von Rechtsanwalt Michael Zhdanov" loading="lazy"></div>
-        <div><h3>Michael Zhdanov</h3><p class="role">Kanzleiinhaber</p></div>
-        <p class="bio">Er betrachtet rechtliche Fragen nie isoliert, sondern immer auch wirtschaftlich und praktisch. Diese Sicht bringt er aus Wirtschaftskanzleien und aus einem E‑Commerce‑Unternehmen mit, das er mit aufgebaut hat.</p>
-        <dl>
+        <div><h3>Michael Zhdanov</h3><p class="role">Rechtsanwalt und Kanzleiinhaber</p><p>Immobilienrecht | Mietrecht | Wohnungseigentumsrecht</p></div>
+        <p class="bio">Michael Zhdanov verbindet immobilienrechtliche Expertise mit unternehmerischem Verständnis und wirtschaftlicher Weitsicht. Er berät und vertritt Immobilienunternehmen, Eigentümer, Vermieter und private Mandanten bei komplexen rechtlichen Fragestellungen. Seine Erfahrung aus renommierten Wirtschaftskanzleien verbindet er mit einem lösungsorientierten und strategischen Beratungsansatz.</p>
+        <div class="experience"><h4>Ausgewählte berufliche Stationen</h4><dl>
           <div><dt>White &amp; Case, Frankfurt am Main</dt><dd>Gesellschafts- und Vertragsrecht, internationale Mandate</dd></div>
           <div><dt>Leinemann &amp; Partner, Berlin</dt><dd>Bau-, Immobilien- und Vertragsrecht</dd></div>
-        </dl>
+        </dl></div>
       </article>
       <article class="person" id="zorn">
         <div class="portrait"><img src="img/profile-placeholder.svg" width="450" height="450" alt="Neutrales Profilbild von Rechtsanwältin Jeannine Zorn" loading="lazy"></div>
-        <div><h3>Jeannine Zorn</h3><p class="role">Rechtsanwältin</p></div>
-        <p class="bio">Sie ist seit 2017 anwaltlich tätig und berät vor allem im Wohn- und Gewerberaummietrecht sowie im WEG‑Recht. Internationale Erfahrung hat sie in Tokio gesammelt.</p>
-        <dl>
+        <div><h3>Jeannine Zorn</h3><p class="role">Rechtsanwältin · Seit 2017 anwaltlich tätig</p><p>Wohnraummietrecht | Gewerberaummietrecht | Wohnungseigentumsrecht</p></div>
+        <p class="bio">Jeannine Zorn berät und vertritt Mandanten in komplexen miet- und wohnungseigentumsrechtlichen Angelegenheiten. Ihre langjährige anwaltliche Erfahrung verbindet sie mit einer strukturierten, lösungsorientierten Arbeitsweise und internationaler Perspektive.</p>
+        <div class="experience"><h4>Internationaler Werdegang</h4><dl>
           <div><dt>Oh‑Ebashi LPC &amp; Partners, Tokio</dt><dd>Berufliche Station in Japan</dd></div>
           <div><dt>DAAD‑Stipendium</dt><dd>Programm „Sprache und Praxis in Japan“</dd></div>
-        </dl>
+        </dl></div>
       </article>
     </div>
     <div class="tongues">
-      <h3>Schreiben Sie uns in Ihrer Sprache</h3>
+      <h3>Rechtsberatung in Ihrer Sprache</h3>
       <ul>
-        <li><a href="#kontakt" data-sprache="Deutsch">Beratung auf Deutsch</a></li>
-        <li><a href="#kontakt" data-sprache="English" lang="en">Advice in English</a></li>
-        <li><a href="#kontakt" data-sprache="Русский" lang="ru">Консультации на русском</a></li>
-        <li><a href="#kontakt" data-sprache="Português" lang="pt">Atendimento em português</a></li>
+        <li><a href="#kontakt" data-sprache="Deutsch"><strong>Deutsch</strong><br>Rechtsberatung auf Deutsch</a></li>
+        <li><a href="#kontakt" data-sprache="English" lang="en"><strong>English</strong><br>Legal advice in English</a></li>
+        <li><a href="#kontakt" data-sprache="Русский" lang="ru"><strong>Русский</strong><br>Юридические консультации на русском языке</a></li>
+        <li><a href="#kontakt" data-sprache="Português" lang="pt"><strong>Português</strong><br>Atendimento em português</a></li>
       </ul>
     </div>
   </div>
@@ -445,7 +447,7 @@ form .btn{width:100%;margin-top:22px}
 
 <section class="section" id="bewertungen">
   <div class="wrap">
-    <h2>Das sagen Mandanten</h2>
+    <h2>Das sagen unsere Mandanten</h2>
     <ul class="quotes" tabindex="0" aria-label="Bewertungen von Mandanten">
       <li><div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div><blockquote>„Herr Zhdanov ist ein sehr kompetenter und engagierter Rechtsanwalt. Er arbeitet schnell, zuverlässig und erklärt alles verständlich. Ich habe mich jederzeit gut beraten und bestens vertreten gefühlt. Klare Empfehlung.“</blockquote><footer>L. A., 04.08.2026<br>Mietrecht &amp; Wohnungseigentumsrecht</footer></li>
       <li><div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div><blockquote>„Herr Zhdanov hat mir sehr professionell mit der Prüfung meines Grundstückskaufvertrages geholfen. Vielen Dank!“</blockquote><footer>M. E., 27.06.2026<br>Grundstücksrecht &amp; Immobilienrecht</footer></li>
@@ -458,12 +460,12 @@ form .btn{width:100%;margin-top:22px}
 <section class="section mist" id="mehr" aria-label="Artikel und Karriere">
   <div class="wrap two">
     <div id="artikel">
-      <h2>Artikel</h2>
-      <p>Hier erklären wir künftig Fragen aus dem Immobilienrecht. Die ersten Beiträge sind in Vorbereitung.</p>
+      <h2>Publikationen &amp; Podcast</h2>
+      <p>Aktuelle rechtliche Entwicklungen, praxisnahe Empfehlungen und juristische Einblicke rund um das Immobilienrecht.</p>
     </div>
     <div id="karriere">
-      <h2>Karriere</h2>
-      <p>Die Karriereseite ist in Vorbereitung. Rechtsanwältinnen, Rechtsanwälte und Referendare können sich schon jetzt per E‑Mail vorstellen.</p>
+      <h2>Karriere bei uns</h2>
+      <p>Gestalten Sie mit uns eine moderne, wachsende und international ausgerichtete Kanzlei. Wir freuen uns auf engagierte Rechtsanwälte und Referendare.</p>
       <a class="btn btn-line" href="mailto:office@zhdanov-kanzlei.de?subject=Bewerbung"><svg aria-hidden="true"><use href="#i-mail"/></svg>Per E-Mail vorstellen</a>
     </div>
   </div>
@@ -473,10 +475,11 @@ form .btn{width:100%;margin-top:22px}
   <div class="wrap grid">
     <div>
       <h2>Schildern Sie uns Ihr Anliegen</h2>
-      <p class="lead">Unverbindlich, per Formular, Telefon oder E-Mail. Die Beratung ist auch per Video möglich.</p>
+      <p class="lead">Kontaktieren Sie uns für eine erste Einschätzung, ob und wie wir Sie anwaltlich unterstützen können. Beratungstermine sind persönlich, telefonisch oder per Videokonferenz möglich.</p>
       <ul class="ways-in">
         <li><span>Telefon</span><a href="tel:+493070012509">030 7001 2509</a></li>
         <li><span>E-Mail</span><a href="mailto:office@zhdanov-kanzlei.de">office@zhdanov-kanzlei.de</a></li>
+        <li><span>Adresse</span><p>Kurfürstendamm 96, 10709 Berlin</p></li>
         <li><span>Bürozeiten</span><p>Mo. bis Do. 09:00–13:00 und 15:00–18:00 Uhr<br>Fr. 09:00–14:00 Uhr</p></li>
       </ul>
     </div>
@@ -543,7 +546,7 @@ form .btn{width:100%;margin-top:22px}
   $$('[data-sprache]').forEach(function(a){a.addEventListener('click',function(){$('#sprache').value=a.dataset.sprache})});
 
   /* Sprachwechsel bleibt am selben Abschnitt */
-  $('.lang').addEventListener('click',function(){var c=$$('main section[id]').filter(function(x){return x.getBoundingClientRect().top<innerHeight/2}).pop();if(c&&c.id!=='top')this.hash=c.id});
+  $('.lang').addEventListener('change',function(){var c=$$('main section[id]').filter(function(x){return x.getBoundingClientRect().top<innerHeight/2}).pop();location.href=this.value+(c&&c.id!=='top'?'#'+c.id:'')});
 
   /* Daumenleiste: nach dem ersten Bildschirm, nicht über dem Formular */
   if('IntersectionObserver'in window){

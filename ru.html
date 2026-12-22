@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zhdanov Kanzlei | Адвокаты по недвижимости в Берлине</title>
+<meta name="description" content="Zhdanov Kanzlei консультирует и представляет собственников, арендодателей, арендаторов, покупателей и инвесторов по вопросам немецкого права недвижимости.">
+<link rel="canonical" href="https://zhdanov-kanzlei.de/ru.html">
+<meta name="theme-color" content="#0b4c97">
+<link rel="alternate" hreflang="de" href="https://zhdanov-kanzlei.de/">
+<link rel="alternate" hreflang="en" href="https://zhdanov-kanzlei.de/en.html">
+<link rel="alternate" hreflang="ru" href="https://zhdanov-kanzlei.de/ru.html">
+<link rel="alternate" hreflang="pt" href="https://zhdanov-kanzlei.de/pt.html">
+<link rel="alternate" hreflang="x-default" href="https://zhdanov-kanzlei.de/">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<style>
+/* ---------- Grundlagen ---------- */
+:root{
+  --navy:#031c48; --navy-2:#0d2e66; --blue:#1d4f91; --blue-dark:#123b6e; --blue-light:#a9c8ec;
+  --paper:#fff; --mist:#f5f7fa; --line:#dbe1e9; --text:#1f2933; --muted:#4d5b69; --error:#a3231f;
+  --serif:Georgia,"Noto Serif","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --gutter:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));
+  --max:1200px; --head:64px; --space:clamp(64px,9vw,120px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 16px);-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light}
+body{margin:0;font:400 1.0625rem/1.6 var(--sans);color:var(--text);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--navy);line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(1.85rem,1.35rem + 2vw,2.9rem);letter-spacing:-.012em}
+p{text-wrap:pretty}
+a{color:var(--blue);text-underline-offset:.2em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid #4a90e2;outline-offset:3px;border-radius:2px}
+.wrap{width:100%;max-width:calc(var(--max) + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--space)}
+.mist{background:var(--mist)}
+.lead{color:var(--muted);font-size:clamp(1.0625rem,1rem + .3vw,1.2rem);max-width:38em;margin-top:1rem}
+.nowrap{white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:12px 16px;z-index:200}
+.skip:focus{left:8px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:.7em 1.5em;border-radius:3px;border:1px solid transparent;font-weight:600;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center;transition:background-color .15s,color .15s,border-color .15s}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--blue)}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-white:hover{background:#e4eefa}
+.call{background:var(--navy);color:#fff}
+.call:hover{background:var(--blue)}
+.call .num{display:none}
+.btn-line{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-line:hover{background:var(--navy);color:#fff}
+
+/* ---------- Kopfzeile ---------- */
+.head{position:fixed;inset:0 0 auto;z-index:100;color:#fff;transition:background-color .2s,color .2s,box-shadow .2s}
+.head .wrap{display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);height:var(--head)}
+.brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font-family:var(--serif);font-size:1.15rem;white-space:nowrap;margin-right:auto;min-height:44px}
+.brand span.mark{position:relative;width:48px;height:38px;flex:none}
+.brand img{position:absolute;inset:0;width:48px;height:auto;transition:opacity .2s}
+.brand .navy{opacity:0}
+.head nav{display:none}
+.head nav a{color:inherit;text-decoration:none;font-weight:500;font-size:.975rem;padding:12px 0;box-shadow:inset 0 0 0 transparent}
+.head nav a:hover,.head nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.45em}
+.head-tel{color:inherit;text-decoration:none;font-weight:600;font-size:.975rem;display:none;align-items:center;gap:.5em;white-space:nowrap;min-height:44px}
+.head-tel svg{width:18px;height:18px}
+.head-tel:hover{text-decoration:underline;text-underline-offset:.3em}
+.lang{color:inherit;text-decoration:none;font-weight:600;font-size:.975rem;min-width:44px;min-height:44px;display:inline-grid;place-items:center;border-radius:3px}
+.lang{background:transparent;border:1px solid currentColor;font-family:inherit;padding:0 4px;max-width:66px}.lang option{color:#031c48;background:white}.lang:hover{text-decoration:underline;text-underline-offset:.3em}
+.head .wrap .lang{margin-left:-6px;margin-right:-6px}
+.menu-btn{display:grid;place-items:center;width:48px;height:48px;margin-right:-12px;background:none;border:0;color:inherit}
+.menu-btn svg{width:28px;height:28px}
+.menu-btn .x{display:none}
+.is-solid .head,.menu-open .head{color:var(--navy);background:#fff;box-shadow:0 1px 0 var(--line)}
+.is-solid .brand .navy,.menu-open .brand .navy{opacity:1}
+.is-solid .brand .light,.menu-open .brand .light{opacity:0}
+.menu-open .menu-btn .x{display:block}.menu-open .menu-btn .bars{display:none}
+
+.sheet{position:fixed;inset:var(--head) 0 0;z-index:99;background:#fff;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;transition:opacity .18s,visibility 0s .18s;padding-bottom:max(24px,env(safe-area-inset-bottom))}
+.menu-open .sheet{visibility:visible;opacity:1;transition:opacity .18s}
+.menu-open{overflow:hidden}
+.sheet .wrap{display:grid;gap:28px;padding-block:12px 0}
+.sheet li a{display:block;padding:15px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.6rem;line-height:1.25;color:var(--navy);text-decoration:none}
+.sheet .acts{display:grid;gap:12px;align-content:start}
+
+/* ---------- Bühne: Himmel, Reichstag und Haus am Spreeufer, Wasserlinie ----------
+   Die Häuser sind freigestellt, der Himmel ist der Verlauf der Bühne.
+   --b = Breite des Bildes. Anteile daran: Fuß des Reichstags .2785, Fahnenspitze .0092, linker Eckturm .134, großer Turm links .2108. */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;display:flex;flex-direction:column;
+  --b:145vw; --w:26px;
+  min-height:min(100svh,1000px);padding-top:var(--head);
+  background:linear-gradient(#0b4587 0,#0f5aa6 55%,#1b6cb8 100%)}
+.hero-copy{padding-top:clamp(16px,3svh,44px)}
+.hero h1{color:#fff;font-size:clamp(1.9rem,10.2vw,4.4rem);line-height:1.06;letter-spacing:-.018em}
+.hero .sub{margin-top:.8em;font-size:clamp(1.0625rem,1rem + .4vw,1.25rem);line-height:1.45;max-width:32em}
+.hero .langs{margin-top:.4em;font-size:1rem;line-height:1.5;color:#dbe8f7}
+.hero .langs .pre,.hero .long{display:none}
+.hero .acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.hero .acts .btn{padding-inline:.4em}
+.hero .view{position:relative;z-index:-1;flex:1 0 auto;height:calc(var(--b)*.2693 + var(--w) + 14px)}
+.hero .view img{position:absolute;left:0;top:calc(100% - var(--w) - var(--b)*.2785);width:var(--b);height:calc(var(--b)*.4569);max-width:none}
+.duo{background:#fff;color:var(--text)}
+.duo ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7.6em),1fr));column-gap:12px}
+.duo a{display:flex;align-items:center;gap:10px;padding:16px 0;color:inherit;text-decoration:none;line-height:1.25;height:100%}
+.duo strong{display:block;font:400 1.0625rem/1.2 var(--serif);color:var(--navy)}
+.duo a:hover strong{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.duo small{display:block;font-size:.875rem;color:var(--muted);margin-top:3px}
+.face{width:clamp(48px,14.4vw,56px);aspect-ratio:1;border-radius:50%;overflow:hidden;flex:none}
+.face img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- Rechtsgebiete ---------- */
+.fields{margin-top:clamp(28px,4vw,52px);border-top:1px solid var(--line)}
+.field h3{font:inherit}
+.field button{display:grid;grid-template-columns:1fr 24px;gap:2px 16px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 0}
+.field button b{font:400 1.3rem/1.25 var(--serif);color:var(--navy);hyphens:manual}
+.field button span{grid-column:1;color:var(--muted);font-size:1rem;line-height:1.45}
+.field button svg{grid-column:2;grid-row:1/3;width:24px;height:24px;color:var(--blue);transition:transform .2s}
+.field button[aria-expanded=true] svg{transform:rotate(180deg)}
+.field button[aria-expanded=true]{border-bottom-color:transparent}
+.js .panel[hidden]{display:none}
+.panel{padding:0 0 26px;border-bottom:1px solid var(--line)}
+.panel p{max-width:36em}
+.panel .btn{margin-top:20px}
+.panel .big{display:none}
+.note{margin-top:28px;font-size:.9375rem;color:var(--muted);max-width:46em}
+
+/* ---------- Team ---------- */
+.people{display:grid;gap:52px;margin-top:clamp(28px,4vw,52px)}
+.person{display:grid;grid-template-columns:clamp(104px,30vw,176px) minmax(0,1fr);column-gap:clamp(18px,2.4vw,30px);align-items:center;align-content:start}
+.portrait{aspect-ratio:1;overflow:hidden;border-radius:3px}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.person h3{font-size:clamp(1.5rem,1.3rem + .9vw,2rem)}
+.person .role{color:var(--blue);font-weight:600;margin-top:4px}
+.experience h4{margin:0 0 12px;font-size:1rem;color:var(--navy)}.person>:nth-child(n+3){grid-column:1/-1}
+.person .bio{margin-top:22px}
+.person dl{margin-top:18px;border-top:1px solid var(--line)}
+.person dl div{padding:12px 0;border-bottom:1px solid var(--line)}
+.person dt{font-weight:600;color:var(--navy)}
+.person dd{color:var(--muted);font-size:1rem}
+.tongues{margin-top:clamp(44px,5vw,68px)}
+.tongues h3{font-size:1.45rem}
+.tongues ul{display:grid;margin-top:18px;border-top:1px solid var(--line)}
+.tongues a{display:block;padding:15px 0;border-bottom:1px solid var(--line);color:var(--blue);font-weight:500;text-decoration:none;height:100%}
+.tongues a:hover{text-decoration:underline}
+
+/* ---------- Artikel und Karriere ---------- */
+.two{display:grid;gap:40px}
+.two h2{font-size:clamp(1.6rem,1.3rem + 1vw,2.1rem)}
+.two p{margin-top:12px;max-width:32em}
+.two .btn{margin-top:20px}
+
+/* ---------- Bewertungen ---------- */
+.quotes{display:flex;gap:16px;margin-top:clamp(28px,4vw,44px);margin-inline:calc(var(--gutter)*-1);padding:2px var(--gutter) 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter);-webkit-overflow-scrolling:touch}
+.quotes li{flex:0 0 min(86%,320px);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:3px;padding:24px 22px;display:flex;flex-direction:column}
+.stars{color:var(--blue);letter-spacing:.12em;font-size:1.05rem;line-height:1}
+.quotes blockquote{font:400 1.125rem/1.5 var(--serif);color:var(--navy);margin:14px 0 20px}
+.quotes footer{margin-top:auto;font-size:.9375rem;color:var(--muted);line-height:1.45}
+.more{display:inline-block;margin-top:14px;padding:10px 0;font-weight:600}
+
+/* ---------- Kontakt ---------- */
+.contact{position:relative;isolation:isolate;background:var(--navy);color:#dfe8f3;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0 0 auto;height:min(46vw,520px);z-index:-1;background:url(img/wasser-1600.webp) center top/cover;opacity:.38;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.contact h2{color:#fff}
+.contact .lead{color:#dfe8f3}
+.grid{display:grid;gap:40px}
+.ways-in{margin-top:28px;border-top:1px solid rgba(255,255,255,.28)}
+.ways-in li{border-bottom:1px solid rgba(255,255,255,.28);padding:14px 0}
+.ways-in span{display:block;font-size:.9375rem;color:#c3d3e6}
+.ways-in a{display:inline-block;color:#fff;text-decoration:none;font-size:1.3rem;line-height:1.3;padding:9px 0}
+.ways-in a:hover{text-decoration:underline}
+.ways-in p{color:#fff}
+form{background:#fff;color:var(--text);border-radius:3px;padding:clamp(22px,4vw,40px)}
+.row{display:grid;gap:18px}
+form .f{margin-top:18px}
+form .f:first-child,.row .f{margin-top:0}
+.row{margin-top:18px}
+label{display:block;font-weight:600;font-size:.9688rem;color:var(--navy);margin-bottom:6px}
+label i{font-style:normal;font-weight:400;color:var(--muted)}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:50px;padding:11px 13px;border:1px solid #8795a5;border-radius:3px;background:#fff;font-size:1rem;line-height:1.4}
+select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d4f91' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 12px center/22px no-repeat;padding-right:42px;text-overflow:ellipsis}
+textarea{min-height:132px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid #4a90e2;outline-offset:0;border-color:transparent}
+[aria-invalid=true]{border-color:var(--error)!important}
+.err{color:var(--error);font-size:.9375rem;margin-top:5px}
+.err:empty{display:none}
+.check{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start}
+.check input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--blue)}
+.check label{font-weight:400;color:var(--text);margin:0;line-height:1.5}
+form .btn{width:100%;margin-top:22px}
+.status{margin-top:14px}.status:empty{display:none}
+
+/* ---------- Fußzeile ---------- */
+.foot{background:var(--navy);color:#c3d3e6;font-size:.9375rem;padding-bottom:env(safe-area-inset-bottom)}
+.foot .wrap>div{border-top:1px solid rgba(255,255,255,.28);padding-block:24px 28px;display:flex;flex-wrap:wrap;gap:6px 32px;align-items:center}
+.foot p{margin-right:auto}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.foot a{color:#fff;display:inline-block;padding:11px 0}
+
+/* ---------- Daumenleiste (nur Hochformat, Handy) ---------- */
+.bar{position:fixed;inset:auto 0 0;z-index:90;display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:10px var(--gutter) max(10px,env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px 0 var(--line);transform:translateY(110%);visibility:hidden;transition:transform .22s,visibility 0s .22s}
+.bar.on{transform:none;visibility:visible;transition:transform .22s}
+.bar .btn{min-height:50px;padding-inline:.5em}
+@media (max-width:699px) and (orientation:portrait){.bar{display:grid}}
+
+/* ---------- sehr schmal ---------- */
+@media (max-width:359px){
+  .hero .acts{grid-template-columns:1fr}
+  .duo a{flex-direction:column;align-items:flex-start;gap:8px}
+  .brand{font-size:1.05rem;gap:9px}
+}
+@media (min-width:600px){
+  .hero{--b:118vw}
+  .hero h1{font-size:min(7.6vw,4.4rem)}
+  .duo ul{display:flex;gap:40px}
+  .duo li+li a{padding-left:40px;border-left:1px solid var(--line)}
+  .duo strong{font-size:1.2rem}
+  .row{grid-template-columns:1fr 1fr}
+  .tongues ul{grid-template-columns:1fr 1fr;column-gap:36px}
+  .two{grid-template-columns:1fr 1fr;gap:36px clamp(36px,7vw,104px)}
+}
+/* Telefonnummer als lesbare Zeile neben dem Knopf */
+@media (min-width:600px) and (min-height:501px),(min-width:960px){
+  .hero .langs .pre,.hero .long{display:inline}
+  .hero .acts{margin-top:24px;grid-template-columns:auto auto;gap:28px;align-items:center;justify-content:start}
+  .hero .acts .btn{min-height:56px;font-size:1.0625rem}
+  .hero .acts .btn-white{padding-inline:1.7em}
+  .hero .call{background:none;padding:0;text-align:left;gap:14px}
+  .call svg{width:28px;height:28px}
+  .call .short{display:none}
+  .call .num{display:block}
+  .call .num b{display:block;font-weight:600;white-space:nowrap;font-size:1.4rem;line-height:1.2;letter-spacing:.01em}
+  .call .num small{display:block;font-weight:400;font-size:.9375rem;line-height:1.35;margin-top:3px}
+  .call:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+}
+/* ---------- Breit: Text links, Panorama rechts, das Anwaltsfeld liegt vorn am Wasser ----------
+   Das Bild wird so groß wie möglich, ohne dass Dach, Turm oder Fahne den Text berühren:
+   --t rechte Kante von Knopf und Nummer, --a Unterkante davon, --p Oberkante des Anwaltsfelds */
+@media (min-width:560px) and (min-aspect-ratio:1/1){
+  .hero{--w:0px; --hh:clamp(560px,100svh,max(820px,46vw)); --f:clamp(1.7rem,min(5.3vw,var(--hh)*.112),5rem);
+    --t:calc(max(var(--gutter),(100vw - var(--max))/2) + 28.625rem); --a:calc(76px + 13.375rem + 3svh + var(--f)*2.12); --p:calc(var(--hh) - 100px);
+    --b:min(100vw,max(100vw - var(--t),min((100vw - var(--t))/.7892,(var(--p) - var(--a) - 8px)*5.96,(var(--p) - var(--a) + 84px)*3.71),(var(--p) - var(--a) - 14px)*3.71));
+    min-height:var(--hh)}
+  .hero h1{font-size:var(--f);max-width:11.2em}
+  .hero-low{max-width:min(38rem,50vw - 44px)}
+  .hero .view{height:0;min-height:20px}
+  .hero .view img{left:auto;right:0}
+  .call .num small{display:none}
+  .duo{width:fit-content;min-width:calc(100% - var(--b) + 1px)}
+  .duo .wrap{width:auto;max-width:none;margin:0;padding-right:36px;padding-left:max(var(--gutter),(100vw - var(--max))/2)}
+}
+@media (min-width:560px) and (max-width:1199px) and (min-aspect-ratio:1/1){
+  .duo ul{gap:20px}.duo li+li a{padding-left:20px}.duo a{gap:12px}.duo strong{font-size:1.0625rem}
+  .face{width:48px}
+}
+/* Fast quadratisch (halbes Fenster): größere Überschrift */
+@media (min-width:600px) and (max-width:1100px) and (min-aspect-ratio:1/1) and (max-aspect-ratio:5/4){
+  .hero{--f:min(7.6vw,4.4rem)}
+  .hero-low{max-width:38rem}
+}
+/* Handy quer */
+@media (min-width:560px) and (max-width:959px) and (max-height:500px){
+  :root{--head:54px}
+  .head-tel{display:flex}
+  .hero{--hh:max(100svh,336px);--f:min(5vw,11svh);--b:calc(100vw - var(--gutter) - 19.875rem)}
+  .hero-copy{padding-top:4px}
+  .hero .sub{font-size:1rem;line-height:1.35;margin-top:.45em}
+  .hero .langs{font-size:.9375rem;margin-top:.2em}
+  .hero .acts{margin-top:10px;grid-template-columns:auto auto;justify-content:start}
+  .hero .acts .btn{min-height:44px;font-size:.9688rem}
+  .duo a{padding:9px 0}
+  .hero .acts .btn{padding-inline:1em}
+  .hero-low{max-width:calc(100vw - var(--b)*.75 - var(--gutter))}
+  .sheet .wrap{grid-template-columns:1fr 1fr;gap:36px}
+  .sheet li a{font-size:1.2rem;padding:9px 0}
+  .section{padding-block:56px}
+}
+@media (min-width:560px) and (max-width:739px) and (max-height:500px){
+  .hero{--b:calc(100vw - var(--gutter) - 18.125rem)}
+  .duo .wrap{padding-right:16px}
+  .hero .acts .btn{font-size:.9063rem;gap:.4em;padding-inline:.7em}
+  .duo ul{gap:12px}.duo li+li a{padding-left:12px}.duo a{gap:9px}.duo strong{font-size:1rem}
+  .face{width:38px}
+}
+@media (min-width:560px) and (max-width:639px) and (max-height:500px){.face{display:none}.duo a{min-height:64px}}
+@media (max-height:359px) and (max-width:959px){.hero .langs{display:none}}
+/* ---------- Laptop und größer ---------- */
+@media (min-width:960px){
+  :root{--head:76px}
+  .head-tel{display:flex}
+  .duo a{padding-block:18px}
+  .fields{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:repeat(6,auto);border-top:0;column-gap:0}
+  .field{display:contents}
+  .field h3{grid-column:1}
+  .field button{padding:17px 24px;height:100%;border-bottom:1px solid var(--line)!important}
+  .field:first-child button{border-top:1px solid var(--line)}
+  .field button svg{transform:rotate(-90deg)!important}
+  .field button:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+  .field button[aria-expanded=true]{background:var(--navy);border-color:var(--navy)!important}
+  .field button[aria-expanded=true] :is(b,span,svg){color:#fff;text-decoration:none}
+  .panel{grid-column:2;grid-row:1/7;background:var(--mist);border:0;padding:clamp(32px,4vw,60px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+  .panel .big{display:block;font:400 clamp(1.7rem,2.4vw,2.3rem)/1.2 var(--serif);color:var(--navy);margin-bottom:18px}
+  .panel p{font-size:1.15rem;line-height:1.65}
+  .panel .btn{margin-top:28px}
+  .people{grid-template-columns:1fr 1fr;gap:clamp(48px,7vw,104px)}
+  .tongues ul{grid-template-columns:repeat(4,1fr)}
+  .quotes{overflow:visible;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-inline:0;padding-inline:0}
+  .quotes li{padding:32px 30px}
+  .grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(48px,7vw,104px);align-items:start}
+}
+@media (min-width:75em){
+  .head nav{display:flex;gap:clamp(18px,1.9vw,30px)}
+  .menu-btn,.sheet{display:none}
+  .duo a{gap:16px}.face{width:64px}
+}
+@media (min-width:1700px){:root{--max:1360px} body{font-size:1.125rem}}
+@media (hover:none){.call:hover{background:var(--navy)}.btn-line:hover{background:none;color:var(--navy)}}
+@media (prefers-reduced-motion:reduce){*,*::before{transition:none!important}html{scroll-behavior:auto}}
+@media (forced-colors:active){.hero h1,.hero .sub,.hero .langs,.hero .call{color:CanvasText}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 3.5h3.6l1.7 4.4-2.2 1.6a12.5 12.5 0 0 0 6.4 6.4l1.6-2.2 4.4 1.7V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.700a2 2 0 0 1 2-2.200Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 5.500h18v13H3zM3.500 6l8.500 7 8.500-7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9.500 6 6 6-6"/></symbol>
+</svg>
+
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Zhdanov Kanzlei, в начало страницы">
+      <span class="mark"><img class="light" src="img/logo-light.webp" width="200" height="157" alt=""><img class="navy" src="img/logo-navy.webp" width="200" height="157" alt=""></span>
+      <span>Zhdanov Kanzlei</span>
+    </a>
+    <nav aria-label="Главная навигация">
+      <a href="#rechtsgebiete">Области права</a><a href="#team">Команда</a><a href="#bewertungen">Отзывы</a><a href="#artikel">Публикации</a><a href="#karriere">Карьера</a><a href="#kontakt">Контакты</a>
+    </nav>
+    <a class="head-tel" href="tel:+493070012509"><svg aria-hidden="true"><use href="#i-tel"/></svg>030 7001 2509</a>
+    <select class="lang" aria-label="Язык"><option value="/">DE</option><option value="en.html">EN</option><option value="ru.html" selected>RU</option><option value="pt.html">PT</option></select><noscript><a href="/" hreflang="de">DE</a> <a href="en.html" hreflang="en">EN</a> <a href="ru.html" hreflang="ru">RU</a> <a href="pt.html" hreflang="pt">PT</a></noscript>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню">
+      <svg class="bars" viewBox="0 0 28 28" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h22M3 14h22M3 20h22"/></svg>
+      <svg class="x" viewBox="0 0 28 28" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 16 16M22 6 6 22"/></svg>
+    </button>
+  </div>
+</header>
+<div class="sheet" id="menu">
+  <div class="wrap">
+    <ul>
+      <li><a href="#rechtsgebiete">Области права</a></li><li><a href="#team">Команда</a></li><li><a href="#bewertungen">Отзывы</a></li><li><a href="#artikel">Публикации</a></li><li><a href="#karriere">Карьера</a></li><li><a href="#kontakt">Контакты</a></li>
+    </ul>
+    <div class="acts">
+      <a class="btn btn-navy" href="tel:+493070012509"><svg aria-hidden="true"><use href="#i-tel"/></svg>030 7001 2509</a>
+      <a class="btn btn-line" href="mailto:office@zhdanov-kanzlei.de"><svg aria-hidden="true"><use href="#i-mail"/></svg>Написать письмо</a>
+    </div>
+  </div>
+</div>
+
+<main id="inhalt">
+<section class="hero" id="top">
+  <div class="wrap hero-copy">
+    <h1>Ваши адвокаты по недвижимости в&nbsp;Берлине</h1>
+    <div class="hero-low">
+      <p class="sub">Мы консультируем и представляем собственников, компании в сфере недвижимости, арендодателей, арендаторов и инвесторов — во внесудебном порядке и в суде.</p><p class="langs">Индивидуальный подход. Экономическая обоснованность. Ориентация на результат.</p>
+      <p class="langs"><span class="pre">Мы говорим: </span><span lang="de">Deutsch</span>, English, <span lang="ru">Русский</span>, <span lang="pt">Português</span></p>
+      <div class="acts" id="hero-acts">
+        <a class="btn btn-white" href="#kontakt">Опишите ваш вопрос</a>
+        <a class="btn call" href="tel:+493070012509" aria-label="Позвонить 030 7001 2509"><svg aria-hidden="true"><use href="#i-tel"/></svg><span class="short">Позвонить</span><span class="num"><b>030 7001 2509</b><small>Пн–чт 09:00–13:00 и 15:00–18:00<br>Пт 09:00–14:00</small></span></a>
+      </div>
+    </div>
+  </div>
+  <div class="view"><img src="img/spree-1800.webp" srcset="img/spree-1100.webp 1100w, img/spree-1800.webp 1800w, img/spree-2800.webp 2800w" sizes="(min-width:560px) and (min-aspect-ratio:1/1) 80vw, (min-width:600px) 118vw, 145vw" width="2800" height="1279" alt="Здание Рейхстага и Пауль-Лёбе-Хаус на Шпрее в Берлине" fetchpriority="high"></div>
+  <div class="duo">
+    <div class="wrap">
+      <ul>
+        <li><a href="#zhdanov"><span class="face"><img src="img/michael-zhdanov-160.webp" width="160" height="160" alt=""></span><span><strong>Michael Zhdanov</strong><small>Владелец бюро</small></span></a></li>
+        <li><a href="#zorn"><span class="face"><img src="img/profile-placeholder.svg" width="160" height="160" alt=""></span><span><strong>Jeannine Zorn</strong><small>Адвокат</small></span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="rechtsgebiete">
+  <div class="wrap">
+    <h2>С чем вам нужна помощь?</h2>
+    <p class="lead">Мы сопровождаем вас от первичной оценки до защиты ваших требований в суде.</p>
+    <div class="fields" id="fields">
+      <div class="field"><h3><button type="button" aria-expanded="true" aria-controls="p1"><b>Строительное право</b><span>Договоры, дефекты, приёмка, споры с застройщиками</span><svg aria-hidden="true"><use href="#i-down"/></svg></button></h3>
+        <div class="panel" id="p1"><div class="big" aria-hidden="true">Строительное право</div><p>Мы составляем и проверяем строительные договоры по BGB и VOB/B, включая потребительские договоры. При дефектах защищаем гарантийные права, сопровождаем приёмку и представляем вас в спорах с застройщиками и подрядчиками.</p><a class="btn btn-navy" href="#kontakt" data-thema="Baurecht">Написать нам</a></div></div>
+      <div class="field"><h3><button type="button" aria-expanded="true" aria-controls="p2"><b>Арендное право</b><span>Договоры аренды, расторжение, повышение платы, коммунальные расходы</span><svg aria-hidden="true"><use href="#i-down"/></svg></button></h3>
+        <div class="panel" id="p2"><div class="big" aria-hidden="true">Арендное право</div><p>От индивидуальных договоров аренды, расторжения и повышения платы до проверки коммунальных расходов: сопровождаем арендодателей и собственников на всех этапах, при необходимости до судебного выселения.</p><a class="btn btn-navy" href="#kontakt" data-thema="Mietrecht">Написать нам</a></div></div>
+      <div class="field"><h3><button type="button" aria-expanded="true" aria-controls="p3"><b>Право собственности на квартиры</b><span>Оспаривание решений, годовые отчёты, споры с управляющей компанией</span><svg aria-hidden="true"><use href="#i-down"/></svg></button></h3>
+        <div class="panel" id="p3"><div class="big" aria-hidden="true">Право собственности на квартиры</div><p>Мы представляем собственников квартир и их объединения при оспаривании решений, по вопросам общих собраний, годовых отчётов и бюджетов, включая споры с управляющими компаниями.</p><a class="btn btn-navy" href="#kontakt" data-thema="WEG-Recht">Написать нам</a></div></div>
+      <div class="field"><h3><button type="button" aria-expanded="true" aria-controls="p4"><b>Земельное и имущественное право</b><span>Соседи, земельный реестр, сервитуты, дарение</span><svg aria-hidden="true"><use href="#i-down"/></svg></button></h3>
+        <div class="panel" id="p4"><div class="big" aria-hidden="true">Земельное и имущественное право</div><p>Консультируем по земельным вопросам, спорам с соседями, земельному реестру, передаче и дарению недвижимости. Помогаем по вопросам сервитутов, права прохода и земельных обременений.</p><a class="btn btn-navy" href="#kontakt" data-thema="Immobilien- und Grundstücksrecht">Написать нам</a></div></div>
+      <div class="field"><h3><button type="button" aria-expanded="true" aria-controls="p5"><b>Договоры купли-продажи недвижимости</b><span>Проверка договора до нотариуса, дефекты после покупки</span><svg aria-hidden="true"><use href="#i-down"/></svg></button></h3>
+        <div class="panel" id="p5"><div class="big" aria-hidden="true">Договоры купли-продажи недвижимости</div><p>До покупки или продажи проверяем проект договора, сопровождаем к нотариусу и выясняем вопросы ответственности. При дефектах после покупки защищаем требования вплоть до расторжения договора.</p><a class="btn btn-navy" href="#kontakt" data-thema="Immobilienkaufvertrag">Написать нам</a></div></div>
+      <div class="field"><h3><button type="button" aria-expanded="true" aria-controls="p6"><b>Исполнительное производство</b><span>Взыскание требований, принудительная продажа, защита от взыскания</span><svg aria-hidden="true"><use href="#i-down"/></svg></button></h3>
+        <div class="panel" id="p6"><div class="big" aria-hidden="true">Исполнительное производство</div><p>Представляем кредиторов и должников: от исполнения судебных требований и принудительных торгов до защиты от необоснованных мер взыскания.</p><a class="btn btn-navy" href="#kontakt" data-thema="Zwangsvollstreckungsrecht">Написать нам</a></div></div>
+    </div>
+    <p class="note">Информация на сайте носит общий характер и не заменяет индивидуальную юридическую консультацию.</p>
+  </div>
+</section>
+
+<section class="section mist" id="team">
+  <div class="wrap">
+    <h2>Юридическая экспертиза. Предпринимательское понимание.</h2>
+    <p class="lead">Ваша команда по недвижимости, аренде и праву собственности на квартиры.</p>
+    <div class="people">
+      <article class="person" id="zhdanov">
+        <div class="portrait"><img src="img/michael-zhdanov.webp" width="800" height="800" alt="Портрет адвоката Михаила Жданова" loading="lazy"></div>
+        <div><h3>Michael Zhdanov</h3><p class="role">Адвокат и владелец бюро</p><p>Право недвижимости | Арендное право | Право собственности на квартиры</p></div>
+        <p class="bio">Михаил Жданов сочетает экспертизу в праве недвижимости с предпринимательским пониманием и экономической дальновидностью. Он консультирует и представляет компании в сфере недвижимости, собственников, арендодателей и частных клиентов по сложным юридическим вопросам. Опыт работы в известных коммерческих юридических фирмах он сочетает со стратегическим подходом, ориентированным на решение задач.</p>
+        <div class="experience"><h4>Избранный профессиональный опыт</h4><dl>
+          <div><dt>White &amp; Case, Frankfurt am Main</dt><dd>Корпоративное и договорное право, международные дела</dd></div>
+          <div><dt>Leinemann &amp; Partner, Berlin</dt><dd>Строительное, имущественное и договорное право</dd></div>
+        </dl></div>
+      </article>
+      <article class="person" id="zorn">
+        <div class="portrait"><img src="img/profile-placeholder.svg" width="450" height="450" alt="Нейтральный аватар адвоката Жанин Цорн" loading="lazy"></div>
+        <div><h3>Jeannine Zorn</h3><p class="role">Адвокат · Практикует с 2017 года</p><p>Аренда жилья | Коммерческая аренда | Право собственности на квартиры</p></div>
+        <p class="bio">Жанин Цорн консультирует и представляет клиентов по сложным вопросам арендного права и права собственности на квартиры. Многолетний адвокатский опыт она сочетает со структурированным подходом, ориентированным на решения, и международной перспективой.</p>
+        <div class="experience"><h4>Международный опыт</h4><dl>
+          <div><dt>Oh‑Ebashi LPC &amp; Partners, Tokyo</dt><dd>Профессиональный опыт в Японии</dd></div>
+          <div><dt>Стипендия DAAD</dt><dd>Программа «Язык и практика в Японии»</dd></div>
+        </dl></div>
+      </article>
+    </div>
+    <div class="tongues">
+      <h3>Юридические консультации на вашем языке</h3>
+      <ul>
+        <li><a href="#kontakt" data-sprache="Deutsch" lang="de"><strong>Deutsch</strong><br>Rechtsberatung auf Deutsch</a></li>
+        <li><a href="#kontakt" data-sprache="English" lang="en"><strong>English</strong><br>Legal advice in English</a></li>
+        <li><a href="#kontakt" data-sprache="Русский" lang="ru"><strong>Русский</strong><br>Юридические консультации на русском языке</a></li>
+        <li><a href="#kontakt" data-sprache="Português" lang="pt"><strong>Português</strong><br>Atendimento em português</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="bewertungen">
+  <div class="wrap">
+    <h2>Что говорят наши клиенты</h2>
+    <ul class="quotes" tabindex="0" aria-label="Отзывы клиентов">
+      <li><div class="stars" role="img" aria-label="5 из 5 звёзд">★★★★★</div><blockquote>«Господин Жданов — очень компетентный и увлечённый адвокат. Он работает быстро и надёжно, всё понятно объясняет. Я всегда чувствовал, что получаю хорошие советы и качественное представительство. Однозначно рекомендую».</blockquote><footer>L. A., 4 августа 2026<br>Арендное право и собственность на квартиры</footer></li>
+      <li><div class="stars" role="img" aria-label="5 из 5 звёзд">★★★★★</div><blockquote>«Господин Жданов профессионально помог мне проверить договор купли-продажи земли. Большое спасибо!»</blockquote><footer>M. E., 27 июня 2026<br>Земельное право и право недвижимости</footer></li>
+      <li><div class="stars" role="img" aria-label="5 из 5 звёзд">★★★★★</div><blockquote>«Господин Жданов квалифицированно проконсультировал меня и успешно защитил мои интересы в исполнительном производстве. Большое спасибо за отличную поддержку!»</blockquote><footer>P. B., 12 июня 2026<br>Исполнительное производство</footer></li>
+    </ul>
+    <a class="more" href="https://www.anwalt.de/michael-zhdanov/bewertungen" target="_blank" rel="noopener noreferrer">Все отзывы на anwalt.de</a><p class="note">Оригиналы на немецком, перевод наш.</p>
+  </div>
+</section>
+
+<section class="section mist" id="mehr" aria-label="Публикации и карьера">
+  <div class="wrap two">
+    <div id="artikel">
+      <h2>Публикации и подкаст</h2>
+      <p>Актуальные правовые изменения, практические рекомендации и юридические обзоры в области недвижимости.</p>
+    </div>
+    <div id="karriere">
+      <h2>Карьера у нас</h2>
+      <p>Создавайте вместе с нами современное, развивающееся и международно ориентированное адвокатское бюро. Мы рады заинтересованным адвокатам и юридическим стажёрам.</p>
+      <a class="btn btn-line" href="mailto:office@zhdanov-kanzlei.de?subject=Application"><svg aria-hidden="true"><use href="#i-mail"/></svg>Напишите нам по электронной почте</a>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="kontakt">
+  <div class="wrap grid">
+    <div>
+      <h2>Расскажите нам о вашем деле</h2>
+      <p class="lead">Свяжитесь с нами для первоначальной оценки того, можем ли мы помочь вам как адвокаты и каким образом. Консультации возможны лично, по телефону или видеосвязи.</p>
+      <ul class="ways-in">
+        <li><span>Телефон</span><a href="tel:+493070012509">030 7001 2509</a></li>
+        <li><span>Эл. почта</span><a href="mailto:office@zhdanov-kanzlei.de">office@zhdanov-kanzlei.de</a></li>
+        <li><span>Адрес</span><p>Kurfürstendamm 96, 10709 Berlin</p></li>
+        <li><span>Часы работы</span><p>Пн–чт 09:00–13:00 и 15:00–18:00<br>Пт 09:00–14:00</p></li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div class="f"><label for="name">Имя</label><input id="name" name="name" autocomplete="name" required data-err="Введите имя."><p class="err" id="name-e"></p></div>
+      <div class="row">
+        <div class="f"><label for="email">Эл. почта</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" required data-err="Введите действующий адрес электронной почты."><p class="err" id="email-e"></p></div>
+        <div class="f"><label for="telefon">Телефон <i>(необязательно)</i></label><input id="telefon" name="telefon" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="thema">Тема</label><select id="thema" name="rechtsgebiet" required data-err="Выберите тему."><option value="">Выберите</option><option value="Baurecht">Строительное право</option><option value="Mietrecht">Арендное право</option><option value="WEG-Recht">Право собственности на квартиры</option><option value="Immobilien- und Grundstücksrecht">Земельное и имущественное право</option><option value="Immobilienkaufvertrag">Договоры купли-продажи недвижимости</option><option value="Zwangsvollstreckungsrecht">Исполнительное производство</option><option value="Sonstiges">Прочее</option></select><p class="err" id="thema-e"></p></div>
+        <div class="f"><label for="sprache">Язык</label><select id="sprache" name="sprache"><option>Deutsch</option><option>English</option><option selected>Русский</option><option>Português</option></select></div>
+      </div>
+      <div class="f"><label for="nachricht">Сообщение</label><textarea id="nachricht" name="nachricht" rows="5" required data-err="Кратко опишите ваше дело."></textarea><p class="err" id="nachricht-e"></p></div>
+      <div class="f"><label for="quelle">Как вы узнали о нас? <i>(необязательно)</i></label><select id="quelle" name="quelle"><option value="Keine Angabe">Не указывать</option><option>Google Maps</option><option>anwalt.de</option><option value="Empfehlung">Рекомендация</option><option>LinkedIn</option><option value="Andere Website oder Online-Plattform">Другой сайт или платформа</option><option value="Ich war bereits Mandant/in">Я уже был клиентом</option><option value="Sonstiges">Прочее</option></select></div>
+      <div class="f"><div class="check"><input type="checkbox" id="ds" name="datenschutz" required data-err="Подтвердите политику конфиденциальности."><label for="ds">Я ознакомился с <a href="datenschutz.html">политикой конфиденциальности (на немецком)</a> и согласен на обработку моих данных для рассмотрения запроса.</label></div><p class="err" id="ds-e"></p></div>
+      <button class="btn btn-navy" type="submit">Отправить</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><div>
+    <p>© 2026 Zhdanov Kanzlei, Kurfürstendamm 96, 10709 Berlin</p>
+    <nav aria-label="Legal"><a href="impressum.html">Правовая информация (на немецком)</a><a href="datenschutz.html">Конфиденциальность (на немецком)</a></nav>
+  </div></div>
+</footer>
+
+<div class="bar" id="bar">
+  <a class="btn btn-line" href="tel:+493070012509"><svg aria-hidden="true"><use href="#i-tel"/></svg>Позвонить</a>
+  <a class="btn btn-navy" href="#kontakt"><svg aria-hidden="true"><use href="#i-mail"/></svg>Написать</a>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,$=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return[].slice.call((c||document).querySelectorAll(s))};
+  root.classList.add('js');
+
+  /* Kopfzeile: über dem Himmel durchsichtig, danach weiß */
+  var solid=function(){root.classList.toggle('is-solid',scrollY>24)};solid();addEventListener('scroll',solid,{passive:true});
+
+  /* Menü */
+  var mb=$('.menu-btn'),sheet=$('#menu');
+  function menu(open){root.classList.toggle('menu-open',open);mb.setAttribute('aria-expanded',open);mb.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');$('main').inert=open;$('.foot').inert=open}
+  mb.addEventListener('click',function(){menu(!root.classList.contains('menu-open'))});
+  $$('a',sheet).concat($('.brand')).forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&root.classList.contains('menu-open')){menu(false);mb.focus()}});
+
+  /* Rechtsgebiete: Handy = Aufklappliste, ab 960 px = Liste links, Text rechts */
+  var wide=matchMedia('(min-width:960px)'),full=matchMedia('(min-width:75em)'),btns=$$('#fields button');
+  function show(b,on){b.setAttribute('aria-expanded',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on}
+  function pick(b){btns.forEach(function(x){show(x,x===b)})}
+  function fit(){if(wide.matches){if(!btns.some(function(b){return b.getAttribute('aria-expanded')==='true'}))pick(btns[0])}}
+  btns.forEach(function(b){show(b,false);b.addEventListener('click',function(){
+    if(wide.matches)return pick(b);
+    var open=b.getAttribute('aria-expanded')==='true',y=b.getBoundingClientRect().top;
+    btns.forEach(function(x){show(x,x===b&&!open)});
+    scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'}); /* die angetippte Zeile bleibt unter dem Finger */
+  })});
+  fit();wide.addEventListener('change',fit);full.addEventListener('change',function(){if(full.matches)menu(false)});
+  $$('[data-thema]').forEach(function(a){a.addEventListener('click',function(){$('#thema').value=a.dataset.thema;clear($('#thema'))})});
+  $$('[data-sprache]').forEach(function(a){a.addEventListener('click',function(){$('#sprache').value=a.dataset.sprache})});
+
+  /* Sprachwechsel bleibt am selben Abschnitt */
+  $('.lang').addEventListener('change',function(){var c=$$('main section[id]').filter(function(x){return x.getBoundingClientRect().top<innerHeight/2}).pop();location.href=this.value+(c&&c.id!=='top'?'#'+c.id:'')});
+
+  /* Daumenleiste: nach dem ersten Bildschirm, nicht über dem Formular */
+  if('IntersectionObserver'in window){
+    var seen={},bar=$('#bar'),io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id]=e.isIntersecting||(e.target.id==='kontakt'&&e.boundingClientRect.top<0)});bar.classList.toggle('on',!seen['hero-acts']&&!seen.kontakt)});
+    io.observe($('#hero-acts'));io.observe($('#kontakt'));
+    var links=$$('.head nav a'),sp=new IntersectionObserver(function(es){es.forEach(function(e){var l=links.filter(function(a){return a.hash==='#'+e.target.id})[0];if(l){e.isIntersecting?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')}})},{rootMargin:'-45% 0px -54% 0px'});
+    links.forEach(function(a){if($(a.hash).matches('section'))sp.observe($(a.hash))});
+  }
+
+  /* Formular: Prüfung am Feld; Versand über FormSubmit (formsubmit.co) an die Kanzlei.
+     "Gesendet" steht nur da, wenn der Dienst es bestätigt; sonst Telefon und E-Mail. */
+  var form=$('#form');
+  function clear(f){f.removeAttribute('aria-invalid');f.removeAttribute('aria-describedby');$('#'+f.id+'-e').textContent=''}
+  $$('[data-err]',form).forEach(function(f){f.addEventListener('input',function(){clear(f)})});
+  form.addEventListener('submit',function(e){e.preventDefault();var first;
+    $$('[data-err]',form).forEach(function(f){clear(f);if(!f.checkValidity()||(f.type!=='checkbox'&&!f.value.trim())){f.setAttribute('aria-invalid','true');f.setAttribute('aria-describedby',f.id+'-e');$('#'+f.id+'-e').textContent=f.dataset.err;first=first||f}});
+    $('#status').textContent='';
+    if(first)return first.focus();
+    var st=$('#status'),go=$('button[type=submit]',form),v=function(n){return form.elements[n].value.trim()};
+    st.textContent='Отправляем ваше сообщение …';go.disabled=true;
+    fetch('https://formsubmit.co/ajax/office@zhdanov-kanzlei.de',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({
+      Name:v('name'),'E-Mail':v('email'),Telefon:v('telefon')||'-',Themenbereich:v('rechtsgebiet'),Sprache:v('sprache'),'Aufmerksam geworden durch':v('quelle'),Nachricht:v('nachricht'),
+      _subject:'Anfrage über die Website: '+v('rechtsgebiet'),_replyto:v('email'),_template:'table'})})
+      .then(function(r){return r.json().then(function(d){if(!r.ok||String(d.success)!=='true')throw new Error('nicht gesendet')})})
+      .then(function(){st.textContent='Спасибо! Ваше сообщение отправлено. Мы скоро с вами свяжемся.';form.reset()},function(){st.textContent='Не удалось отправить сообщение. Позвоните по номеру +49 30 7001 2509 или напишите на office@zhdanov-kanzlei.de.'})
+      .then(function(){go.disabled=false});
+  });
+})();
+</script>
+</body>
+</html>
