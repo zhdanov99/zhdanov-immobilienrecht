@@ -24,3 +24,10 @@ Quellen und Lizenzen stehen im Impressum unter "Bildnachweis".
 ## Frühere Fassungen
 
 Tags `live-2026-12-14` und `live-2026-12-22-abend`.
+
+## Bewertungen und Artikel
+
+`_src/quellen.py` enthält die Bewertungen und Artikel von anwalt.de sowie Note und Anzahl bei Google und anwalt.de.
+Kommt etwas dazu: dort eintragen, `STAND` und die Zahlen anpassen (die Zahl 17 steht auch in `st_note` in `_src/texte.py`), dann `python _src/bau.py`.
+Bewertungen immer im Wortlaut. Rezensionen von Google nur mit Einwilligung der Verfasser zitieren, das verlangt Google;
+ohne Einwilligung sind Note, Anzahl mit Datum und Link erlaubt.

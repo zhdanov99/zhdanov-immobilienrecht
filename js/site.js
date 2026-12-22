@@ -35,6 +35,23 @@
     $$('.artikel article').forEach(function(x){sp.observe(x)});
   }
 
+  /* Bewertungen blättern: Pfeile, Pfeiltasten und Wischen; je Schritt so viele Karten, wie zu sehen sind */
+  $$('.karussell').forEach(function(k){
+    var b=$('.bahn',k),leiste=$('.blaettern',k),zur=$('.zur',k),vor=$('.vor',k),z=$('.zaehler',k),li=$$('li',b),ruhig=matchMedia('(prefers-reduced-motion:reduce)'),ziel=null,uhr;
+    function schritt(){return li[1].offsetLeft-li[0].offsetLeft}
+    function sicht(){return Math.max(1,Math.floor((b.clientWidth+24)/schritt()))}
+    function jetzt(){return Math.round(b.scrollLeft/schritt())}
+    function ende(){return b.scrollLeft>=b.scrollWidth-b.clientWidth-4}
+    function stand(){var n=sicht(),s=Math.ceil(li.length/n),a=ende()?s:Math.min(s,Math.floor(jetzt()/n)+1),t=k.dataset.seite.replace('{a}',a).replace('{b}',s);
+      zur.setAttribute('aria-disabled',b.scrollLeft<4);vor.setAttribute('aria-disabled',ende());if(z.textContent!==t)z.textContent=t}
+    function geh(d){var n=sicht(),i=ziel===null?(ende()?li.length-n:jetzt()):ziel;
+      i=Math.max(0,Math.min(li.length-1,(d>0?Math.floor(i/n)+1:Math.ceil(i/n)-1)*n));ziel=i;b.scrollTo({left:i*schritt(),behavior:ruhig.matches?'auto':'smooth'})}
+    zur.addEventListener('click',function(){geh(-1)});vor.addEventListener('click',function(){geh(1)});
+    k.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();geh(e.key==='ArrowRight'?1:-1)}});
+    b.addEventListener('scroll',function(){clearTimeout(uhr);uhr=setTimeout(function(){ziel=null;stand()},120)},{passive:true});
+    addEventListener('resize',stand);leiste.hidden=false;stand();
+  });
+
   /* Formular: Prüfung am Feld; Versand über FormSubmit (formsubmit.co) an die Kanzlei.
      "Gesendet" steht nur da, wenn der Dienst es bestätigt; sonst Telefon und E-Mail. */
   var form=$('#form');if(!form)return;

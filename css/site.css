@@ -147,14 +147,33 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 
 /* ---------- Bewertungen ---------- */
 .stars{color:#a07f47;letter-spacing:.14em;font-size:1.05rem;line-height:1}
-.stimme blockquote{font:400 clamp(1.3rem,1.05rem + 1.200vw,1.95rem)/1.45 var(--serif);color:var(--navy);margin:18px 0 20px;max-width:30em}
-.stimme ul{margin-top:clamp(24px,3.500vw,44px)}
-.stimme .mehr{margin-top:14px}
-blockquote+footer{color:var(--muted);font-size:.9688rem;line-height:1.5}
-blockquote+footer b{color:var(--navy);font-weight:600}
-.stimmen{border-top:1px solid var(--line);margin-bottom:36px}
-.stimmen li{padding:clamp(28px,4vw,52px) 0;border-bottom:1px solid var(--line)}
-.stimmen blockquote{font:400 clamp(1.2rem,1.05rem + .7vw,1.6rem)/1.5 var(--serif);color:var(--navy);margin:14px 0 18px;max-width:34em}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.noten{display:grid;border-top:1px solid var(--line);margin-bottom:clamp(36px,5vw,64px)}
+.noten li{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:22px 0 14px;border-bottom:1px solid var(--line)}
+.zahl{font:400 clamp(3.25rem,2.5rem + 2.5vw,4.5rem)/1 var(--serif);color:var(--navy);letter-spacing:-.02em}
+.noten h2{font-size:1.35rem;display:flex;align-items:center;gap:.4em}
+.noten h2 svg{width:22px;height:22px;flex:none}
+.noten li p:not(.zahl){color:var(--muted);margin-top:4px}
+.karussell{margin-top:clamp(26px,3.5vw,44px)}
+.bahn{--sicht:1.12;--luecke:16px;position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - (var(--sicht) - 1)*var(--luecke))/var(--sicht));gap:var(--luecke);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:1px;scrollbar-width:none;padding:1px}
+.bahn::-webkit-scrollbar{display:none}
+.bahn li{scroll-snap-align:start;min-width:0}
+.bahn a{position:relative;display:flex;flex-direction:column;height:100%;padding:clamp(22px,2.4vw,32px);background:#fff;border-radius:3px;box-shadow:0 0 0 1px var(--line);color:var(--muted);text-decoration:none;transition:box-shadow .15s}
+.bahn blockquote{font:400 1.125rem/1.55 var(--serif);color:var(--navy);margin:16px 0 22px}
+.von{margin-top:auto;font-size:.9688rem;line-height:1.5}
+.von b{color:var(--navy);font-weight:600}
+.bahn .weiter{margin-top:0;padding-top:14px;color:var(--blue)}
+.bahn a:focus-visible{outline-offset:-3px}
+@media (hover:hover){.bahn a:hover{box-shadow:0 0 0 1px var(--navy)}.bahn a:hover .weiter{text-decoration:underline;text-underline-offset:.2em}}
+.blaettern{display:flex;align-items:center;gap:10px;margin-top:20px}
+.blaettern[hidden]{display:none}
+.blaettern button{display:grid;place-items:center;width:52px;height:52px;padding:0;border:1px solid var(--navy);border-radius:3px;background:#fff;color:var(--navy);transition:background-color .15s,color .15s}
+.blaettern button svg{width:24px;height:24px}
+.blaettern .zur svg{transform:scaleX(-1)}
+.blaettern button[aria-disabled=true]{border-color:var(--line);color:#8795a5;cursor:default}
+@media (hover:hover){.blaettern button:not([aria-disabled=true]):hover{background:var(--navy);color:#fff}}
+.zaehler{margin-left:8px;color:var(--muted);font-variant-numeric:tabular-nums}
+.alle{display:flex;flex-wrap:wrap;gap:0 32px;margin-top:14px}
 
 .wer{display:grid;grid-template-columns:clamp(104px,26vw,168px) 1fr;gap:clamp(18px,3vw,40px);align-items:center;margin-top:clamp(44px,6vw,80px)}
 .wer img{border-radius:3px;width:100%;height:auto}
@@ -170,6 +189,14 @@ blockquote+footer b{color:var(--navy);font-weight:600}
 .reihen li{padding:clamp(26px,3.500vw,46px) 0;border-bottom:1px solid var(--line);display:grid;gap:10px 40px}
 .reihen h2{font-size:clamp(1.500rem,1.250rem + 1vw,2rem)}
 .reihen p{max-width:36em}
+.beitraege{margin:clamp(26px,4vw,48px) 0 34px;border-top:1px solid var(--line)}
+.beitraege a{position:relative;display:grid;grid-template-columns:1fr 24px;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--muted);line-height:1.45}
+.beitraege time,.beitraege a>span{grid-column:1;font-size:.9688rem}
+.beitraege h3{grid-column:1;font-size:clamp(1.2rem,1.1rem + .5vw,1.45rem);line-height:1.3;text-wrap:pretty}
+.beitraege svg{grid-column:2;grid-row:1/4;align-self:center;width:24px;height:24px;color:var(--blue);transition:transform .15s}
+.beitraege a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.beitraege a:hover svg{transform:translateX(4px)}
+.podcast{padding-top:0}
 .status-neu{color:var(--blue);font-weight:600}
 .frage{display:grid;gap:26px;justify-items:start}
 
@@ -252,6 +279,8 @@ form .btn{width:100%;margin-top:22px}
   .foot-low nav{margin-left:auto}
 }
 @media (min-width:700px){
+  .bahn{--sicht:2;--luecke:20px}
+  .noten{grid-template-columns:1fr 1fr;column-gap:clamp(36px,5vw,72px)}
   .karten{grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px)}
   .zwei{grid-template-columns:1fr 1fr;gap:36px clamp(36px,7vw,104px)}
   .gebiete{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(36px,5vw,72px)}
@@ -291,20 +320,15 @@ form .btn{width:100%;margin-top:22px}
   .top::before{inset:0 0 0 38%;background:linear-gradient(90deg,var(--navy) 0,rgba(16,45,80,.62) 45%,rgba(16,45,80,.25))}
   .kopf{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,88px);align-items:end}
   .kopf .lead{margin:0 0 .3em}
+  .bahn{--sicht:3;--luecke:24px}
+  .beitraege a{grid-template-columns:11em 1fr 15em 24px;gap:0 28px;align-items:baseline;padding:22px 0}
+  .beitraege time{grid-column:1}.beitraege h3{grid-column:2}.beitraege a>span{grid-column:3}.beitraege svg{grid-column:4;grid-row:1}
   .gebiete{grid-template-columns:repeat(3,1fr);column-gap:0}
   .gebiete li:nth-child(3n-1){border-inline:1px solid var(--line)}
   .gebiete a{padding:30px 28px;align-content:start}
   .gebiete li:nth-child(3n-2) a{padding-left:0}.gebiete li:nth-child(3n) a{padding-right:0}
   .gebiete h3{font-size:1.45rem}
   .zungen ul{grid-template-columns:repeat(4,1fr)}
-  .stimme{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:0 clamp(48px,7vw,104px)}
-  .stimme ul{margin-top:0;grid-column:2;grid-row:1/3}
-  .stimme .mehr{grid-column:2}
-  .stimmen li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);column-gap:clamp(40px,6vw,88px)}
-  .stimmen .stars{grid-column:1;grid-row:1;margin:8px 0 16px}
-  .stimmen li>footer{grid-column:1;grid-row:2;align-self:end}
-  .stimmen li{grid-template-rows:auto 1fr}
-  .stimmen blockquote{grid-column:2;grid-row:1/3;margin:0}
   .profil{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(48px,6vw,96px)}
   .verzeichnis{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(48px,6vw,96px)}
   .index{display:block;position:sticky;top:calc(var(--head) + 32px);align-self:start}
@@ -321,5 +345,5 @@ form .btn{width:100%;margin-top:22px}
 @media (min-width:75em) and (max-width:84.900em){.head-tel{display:none}}
 @media (min-width:1700px){:root{--max:1360px} body{font-size:1.125rem}.hero{min-height:min(100svh,1040px)}}
 @media (min-width:1700px) and (orientation:landscape){.bild{width:min(66%,1320px)}.bild img{object-position:50% 40%}}
-@media (prefers-reduced-motion:reduce){*,*::before{transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before{transition:none!important}html,.bahn{scroll-behavior:auto}}
 @media print{.head,.bar,.bild,.top-bild{display:none}.hero,.top,.ruf,.karte,.tafel{background:none;color:#000}.hero h1,.top h1,.karte h3,.tafel h2,.ruf h2{color:#000}}

@@ -4,6 +4,7 @@ Schreibt 28 Seiten (7 Seiten in 4 Sprachen), die Weiterleitungen der alten Adres
 impressum.html und datenschutz.html werden von Hand gepflegt. Ordner mit _ veröffentlicht GitHub Pages nicht."""
 import hashlib, json, pathlib, re
 from texte import *
+from quellen import *
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HOST = 'https://zhdanov-kanzlei.de'
@@ -151,10 +152,31 @@ def profil(l, k, name):
 </article>'''
 
 
-def zitat(l, i, gross=False):
+def zitat(l, x):
+    auf, zu = {'de': '„“', 'en': '“”', 'ru': '«»', 'pt': '«»'}[l]
+    return f'{auf}{x[:-1]}{zu}.' if l == 'ru' and x.endswith('.') else auf + x + zu
+
+
+def karussell(l):
+    """Bewertungen zum Blättern: ohne JavaScript eine wischbare Reihe, mit JavaScript Pfeile und Zähler."""
     t = T[l]
-    q, wer, was = t['st'][i]
-    return f'<li><div class="stars" role="img" aria-label="{t["st_sterne"]}">★★★★★</div><blockquote>{q}</blockquote><footer><b>{wer}</b><br>{was}</footer></li>'
+    li = ''.join(f'''<li><a href="{original(wer, d, s)}" target="_blank" rel="noopener noreferrer"><span class="stars" role="img" aria-label="{t['st_sterne']}">★★★★★</span>
+        <blockquote>{zitat(l, x[l])}</blockquote><span class="von"><b>{wer}</b>, {datum(l, d)}<br>{G[g][l]}</span><span class="weiter">{t['st_orig']}{ic('pfeil')}<span class="vh">, {t['neu_tab']}</span></span></a></li>
+    ''' for wer, d, g, s, x in BEWERTUNGEN)
+    return f'''<div class="karussell" data-seite="{t['st_seite']}">
+    <ul class="bahn" id="bahn" tabindex="0" aria-label="{t['st_liste']}">{li}</ul>
+    <div class="blaettern" hidden><button type="button" class="zur" aria-controls="bahn" aria-label="{t['st_zur']}">{ic('pfeil')}</button><button type="button" class="vor" aria-controls="bahn" aria-label="{t['st_vor']}">{ic('pfeil')}</button><span class="zaehler" role="status"></span></div>
+  </div>'''
+
+
+G_LOGO = '<svg viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>'
+
+
+def noten(l):
+    """Note und Anzahl je Plattform. Bei Google: Logo ja, keine Sterne neben dem Namen, immer mit Stand."""
+    t = T[l]
+    return '<ul class="noten">' + ''.join(f'''<li><p class="zahl">{q['note'] if l != 'en' else q['note'].replace(',', '.')}</p><div><h2>{logo}{t['st_auf']} {name}</h2><p>{t['st_zahl'].format(n=q['zahl'], d=datum(l, STAND))}</p>
+    <a class="mehr" href="{q['link']}" target="_blank" rel="noopener noreferrer">{text}{ic('pfeil')}<span class="vh">, {t['neu_tab']}</span></a></div></li>''' for name, q, text, logo in (('Google', GOOGLE, t['st_google'], G_LOGO), ('anwalt.de', ANWALT, t['st_alle'], ''))) + '</ul>'
 
 
 def sprachen(l):
@@ -205,10 +227,11 @@ def start(l):
   <ul class="karten">{anwalt_karte(l, 'mz', 'Michael Zhdanov')}
     {anwalt_karte(l, 'jz', 'Jeannine Zorn')}</ul>
 </div></section>
-{sprachen(l)}<section class="section mist" id="bewertungen"><div class="wrap stimme">
-  <h2>{t['st_h']}</h2>
-  <ul>{zitat(l, 0)}</ul>
-  <a class="mehr" href="{p['stimmen']}">{t['st_mehr']}{ic('pfeil')}</a>
+{sprachen(l)}<section class="section mist" id="bewertungen"><div class="wrap">
+  <div class="kopf"><h2>{t['st_h']}</h2><p class="lead">{t['st_lead']}</p></div>
+  {karussell(l)}
+  <p class="alle"><a class="mehr" href="{p['stimmen']}">{t['st_mehr']}{ic('pfeil')}</a><a class="mehr" href="{GOOGLE['link']}" target="_blank" rel="noopener noreferrer">{t['st_google']}{ic('pfeil')}<span class="vh">, {t['neu_tab']}</span></a></p>
+  <p class="note">{t['st_note']}</p>
 </div></section>
 <section class="section" id="mehr"><div class="wrap zwei">
   <div id="artikel"><h2>{t['pub_h']}</h2><p>{t['pub_lead']}</p><a class="mehr" href="{p['publikationen']}">{t['pub_link']}{ic('pfeil')}</a></div>
@@ -247,10 +270,10 @@ def team(l):
 
 def stimmen(l):
     t = T[l]
-    note = f'<p class="note">{t["st_note"]}</p>' if t['st_note'] else ''
     return '<main id="inhalt">\n' + kopfbild(t['st_h'], t['st_lead']) + f'''<section class="section"><div class="wrap">
-  <ul class="stimmen">{zitat(l, 0)}{zitat(l, 1)}{zitat(l, 2)}</ul>
-  <a class="btn btn-line" href="https://www.anwalt.de/michael-zhdanov/bewertungen" target="_blank" rel="noopener noreferrer">{t['st_alle']}</a>{note}
+  {noten(l)}
+  {karussell(l)}
+  <p class="note">{t['st_note']}</p>
   <div class="wer"><img src="/img/michael-zhdanov.webp" width="800" height="800" alt="" loading="lazy"><div><h2>Michael Zhdanov</h2><p>{t['mz']['rolle']}</p><a class="mehr" href="{PFAD[l]['team']}#zhdanov">{t['profil']}{ic('pfeil')}</a></div></div>
 </div></section>
 ''' + aufruf(l)
@@ -258,8 +281,15 @@ def stimmen(l):
 
 def publikationen(l):
     t = T[l]
+    art = ''.join(f'''<li><a href="https://www.anwalt.de/rechtstipps/{u}.html" target="_blank" rel="noopener noreferrer"><time datetime="{d}">{datum(l, d)}</time><h3 lang="de">{n}</h3><span>{G[g][l]}<span class="vh">, {t['neu_tab']}</span></span>{ic('pfeil')}</a></li>
+    ''' for d, n, g, u in ARTIKEL)
     li = ''.join(f'<li><h2>{a}</h2><p>{b}</p><span class="status-neu">{t["pub_status"]}</span></li>' for a, b in t['pub'])
-    return '<main id="inhalt">\n' + kopfbild(t['pub_h'], t['pub_lead']) + f'''<section class="section"><div class="wrap">
+    return '<main id="inhalt">\n' + kopfbild(t['pub_h'], t['pub_lead']) + f'''<section class="section" id="artikel"><div class="wrap">
+  <div class="kopf"><h2>{t['art_h']}</h2><p class="lead">{t['art_lead']}</p></div>
+  <ul class="beitraege">{art}</ul>
+  <a class="btn btn-line" href="{ARTIKEL_ALLE}" target="_blank" rel="noopener noreferrer">{t['art_alle']}</a>
+</div></section>
+<section class="section podcast" id="podcast"><div class="wrap">
   <ul class="reihen">{li}</ul>
 </div></section>
 <section class="section mist"><div class="wrap frage"><div><h2>{t['pub_frage_h']}</h2><p class="lead">{t['pub_frage']}</p></div>
