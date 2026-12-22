@@ -164,8 +164,10 @@ def karussell(l):
         <blockquote>{zitat(l, x[l])}</blockquote><span class="von"><b>{wer}</b>, {datum(l, d)}<br>{G[g][l]}</span><span class="weiter">{t['st_orig']}{ic('pfeil')}<span class="vh">, {t['neu_tab']}</span></span></a></li>
     ''' for wer, d, g, s, x in BEWERTUNGEN)
     return f'''<div class="karussell" data-seite="{t['st_seite']}">
+    <button type="button" class="zur" aria-controls="bahn" aria-label="{t['st_zur']}">{ic('pfeil')}</button>
     <ul class="bahn" id="bahn" tabindex="0" aria-label="{t['st_liste']}">{li}</ul>
-    <div class="blaettern" hidden><button type="button" class="zur" aria-controls="bahn" aria-label="{t['st_zur']}">{ic('pfeil')}</button><button type="button" class="vor" aria-controls="bahn" aria-label="{t['st_vor']}">{ic('pfeil')}</button><span class="zaehler" role="status"></span></div>
+    <button type="button" class="vor" aria-controls="bahn" aria-label="{t['st_vor']}">{ic('pfeil')}</button>
+    <p class="zaehler" role="status"></p>
   </div>'''
 
 
@@ -175,8 +177,12 @@ G_LOGO = '<svg viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#E
 def noten(l):
     """Note und Anzahl je Plattform. Bei Google: Logo ja, keine Sterne neben dem Namen, immer mit Stand."""
     t = T[l]
-    return '<ul class="noten">' + ''.join(f'''<li><p class="zahl">{q['note'] if l != 'en' else q['note'].replace(',', '.')}</p><div><h2>{logo}{t['st_auf']} {name}</h2><p>{t['st_zahl'].format(n=q['zahl'], d=datum(l, STAND))}</p>
-    <a class="mehr" href="{q['link']}" target="_blank" rel="noopener noreferrer">{text}{ic('pfeil')}<span class="vh">, {t['neu_tab']}</span></a></div></li>''' for name, q, text, logo in (('Google', GOOGLE, t['st_google'], G_LOGO), ('anwalt.de', ANWALT, t['st_alle'], ''))) + '</ul>'
+    return '<ul class="noten">' + ''.join(f'''<li><p class="zahl">{q['note'] if l != 'en' else q['note'].replace(',', '.')}</p><div><h2>{logo}{t['st_auf']} {name}</h2><p>{t['st_zahl'].format(n=q['zahl'], d=datum(l, STAND))}</p></div></li>''' for name, q, logo in (('anwalt.de', ANWALT, ''), ('Google', GOOGLE, G_LOGO))) + '</ul>'
+
+
+def alle_knoepfe(l):
+    t = T[l]
+    return '<div class="paar">' + ''.join(f'''<a class="btn btn-line" href="{q['link']}" target="_blank" rel="noopener noreferrer"><span>{text}<span class="vh">, {t['neu_tab']}</span></span></a>''' for q, text in ((ANWALT, t['st_alle']), (GOOGLE, t['st_google']))) + '</div>'
 
 
 def sprachen(l):
@@ -273,6 +279,7 @@ def stimmen(l):
     return '<main id="inhalt">\n' + kopfbild(t['st_h'], t['st_lead']) + f'''<section class="section"><div class="wrap">
   {noten(l)}
   {karussell(l)}
+  {alle_knoepfe(l)}
   <p class="note">{t['st_note'].format(anwalt=ANWALT['link'], google=GOOGLE['link'])}</p>
   <div class="wer"><img src="/img/michael-zhdanov.webp" width="800" height="800" alt="" loading="lazy"><div><h2>Michael Zhdanov</h2><p>{t['mz']['rolle']}</p><a class="mehr" href="{PFAD[l]['team']}#zhdanov">{t['profil']}{ic('pfeil')}</a></div></div>
 </div></section>
