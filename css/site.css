@@ -91,7 +91,8 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 .lang-tel{display:none}
 .bild{order:2;display:block;position:relative;z-index:-1;margin-top:-22px}
 .bild img{width:100%;height:clamp(230px,82vw,70svh);object-fit:cover;object-position:50% 100%}
-.bild::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--navy) 0,rgba(16,45,80,.5) 12%,rgba(16,45,80,0) 30%)}
+/* Überlauf und voller Ton am Anfang: sonst zeigt Safari auf dem iPhone die Bildkante als feine Linie */
+.bild::after{content:"";position:absolute;inset:-3px 0 0;background:linear-gradient(var(--navy) 8px,rgba(16,45,80,.5) 12%,rgba(16,45,80,0) 30%)}
 .trust{order:3;background:var(--tief)}
 .trust ul{display:grid;padding-block:8px}
 .trust li{padding:11px 0 11px 18px;position:relative;font-family:var(--serif);font-size:1.0625rem;line-height:1.35}
@@ -292,7 +293,7 @@ form .btn{width:100%;margin-top:22px}
   .hero{min-height:min(100svh,880px)}
   .bild{position:absolute;inset:0 0 0 auto;width:66%;margin:0}
   .bild img{height:100%;object-position:50% 78%}
-  .bild::after{background:linear-gradient(90deg,var(--navy) 0,rgba(16,45,80,.78) 17%,rgba(16,45,80,0) 48%),linear-gradient(rgba(8,29,56,.62),rgba(8,29,56,0) 150px)}
+  .bild::after{inset:0 0 0 -3px;background:linear-gradient(90deg,var(--navy) 8px,rgba(16,45,80,.78) 17%,rgba(16,45,80,0) 48%),linear-gradient(rgba(8,29,56,.62),rgba(8,29,56,0) 150px)}
   .hero-copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:28px 40px}
   .hero h1{font-size:clamp(2rem,min(4.900vw,9.400svh),4.700rem);max-width:10.500em}
   .hero .sub{max-width:min(29em,41vw)}

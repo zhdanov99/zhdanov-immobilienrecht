@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Bewertungen und Artikel von anwalt.de, Kennzahlen von Google. Stand: STAND.
 Bewertungen: Wortlaut, Initialen und Datum genau wie auf anwalt.de, nichts kürzen oder ändern.
+Nur Bewertungen mit 5 Sternen aufnehmen (Wunsch der Kanzlei); der Hinweis st_note in texte.py nennt sie deshalb eine Auswahl.
 Google-Rezensionen stehen hier absichtlich nicht im Wortlaut: Google verlangt dafür die Einwilligung der Verfasser
 (partnermarketinghub.withgoogle.com/brands/google/use-cases/customer-reviews/). Erlaubt sind Note, Anzahl mit Stand und Link."""
 from urllib.parse import quote

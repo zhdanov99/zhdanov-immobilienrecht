@@ -231,7 +231,7 @@ def start(l):
   <div class="kopf"><h2>{t['st_h']}</h2><p class="lead">{t['st_lead']}</p></div>
   {karussell(l)}
   <p class="alle"><a class="mehr" href="{p['stimmen']}">{t['st_mehr']}{ic('pfeil')}</a><a class="mehr" href="{GOOGLE['link']}" target="_blank" rel="noopener noreferrer">{t['st_google']}{ic('pfeil')}<span class="vh">, {t['neu_tab']}</span></a></p>
-  <p class="note">{t['st_note']}</p>
+  <p class="note">{t['st_note'].format(anwalt=ANWALT['link'], google=GOOGLE['link'])}</p>
 </div></section>
 <section class="section" id="mehr"><div class="wrap zwei">
   <div id="artikel"><h2>{t['pub_h']}</h2><p>{t['pub_lead']}</p><a class="mehr" href="{p['publikationen']}">{t['pub_link']}{ic('pfeil')}</a></div>
@@ -273,7 +273,7 @@ def stimmen(l):
     return '<main id="inhalt">\n' + kopfbild(t['st_h'], t['st_lead']) + f'''<section class="section"><div class="wrap">
   {noten(l)}
   {karussell(l)}
-  <p class="note">{t['st_note']}</p>
+  <p class="note">{t['st_note'].format(anwalt=ANWALT['link'], google=GOOGLE['link'])}</p>
   <div class="wer"><img src="/img/michael-zhdanov.webp" width="800" height="800" alt="" loading="lazy"><div><h2>Michael Zhdanov</h2><p>{t['mz']['rolle']}</p><a class="mehr" href="{PFAD[l]['team']}#zhdanov">{t['profil']}{ic('pfeil')}</a></div></div>
 </div></section>
 ''' + aufruf(l)
