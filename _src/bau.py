@@ -286,7 +286,7 @@ def kontakt(l):
     quellen = ''.join(f'<option value="{w}">{x}</option>' for w, x in zip(QUELLEN, f['quellen']))
     spr = ''.join(f'<option lang="{x}"' + (' selected' if x == l else '') + f'>{NAMEN[x]}</option>' for x in SPRACHEN)
     return '<main id="inhalt">\n' + kopfbild(t['kon_h'], t['kon_lead'] + ' ' + t['kon_lead2']) + f'''<section class="section mist"><div class="wrap kontakt">
-  <form id="form" novalidate data-s1="{f['s1']}" data-s2="{f['s2']}" data-s3="{f['s3']}">
+  <form id="form" novalidate data-s1="{f['s1']}" data-s2="{f['s2']}" data-s3="{f['s3']}" data-s4="{f['s4']}">
     <div class="f"><label for="name">{f['name']}</label><input id="name" name="name" autocomplete="name" required data-err="{f['name_e']}"><p class="err" id="name-e"></p></div>
     <div class="row">
       <div class="f"><label for="email">{f['mail']}</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" required data-err="{f['mail_e']}"><p class="err" id="email-e"></p></div>

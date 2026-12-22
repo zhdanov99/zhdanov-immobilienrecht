@@ -47,11 +47,15 @@
     st.textContent='';
     if(first)return first.focus();
     st.textContent=form.dataset.s1;go.disabled=true;
-    fetch('https://formsubmit.co/ajax/office@zhdanov-kanzlei.de',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({
+    var ab=new AbortController(),uhr=setTimeout(function(){ab.abort()},25000);
+    fetch('https://formsubmit.co/ajax/office@zhdanov-kanzlei.de',{method:'POST',signal:ab.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({
       Name:v('name'),'E-Mail':v('email'),Telefon:v('telefon')||'-',Themenbereich:v('rechtsgebiet'),Sprache:v('sprache'),'Aufmerksam geworden durch':v('quelle'),Nachricht:v('nachricht'),
       _subject:'Anfrage über die Website: '+v('rechtsgebiet'),_replyto:v('email'),_template:'table'})})
       .then(function(r){return r.json().then(function(d){if(!r.ok||String(d.success)!=='true')throw new Error('nicht gesendet')})})
-      .then(function(){st.textContent=form.dataset.s2;form.reset()},function(){st.textContent=form.dataset.s3})
-      .then(function(){go.disabled=false});
+      .then(function(){st.textContent=form.dataset.s2;form.reset()},function(){st.textContent=form.dataset.s3+' ';
+        /* Der Dienst antwortet nicht: dieselbe Nachricht im eigenen E-Mail-Programm öffnen */
+        var a=document.createElement('a');a.textContent=form.dataset.s4;
+        a.href='mailto:office@zhdanov-kanzlei.de?subject='+encodeURIComponent('Anfrage über die Website: '+v('rechtsgebiet'))+'&body='+encodeURIComponent(v('nachricht')+'\n\n'+v('name')+'\n'+v('email')+'\n'+v('telefon'));st.appendChild(a)})
+      .then(function(){clearTimeout(uhr);go.disabled=false});
   });
 })();

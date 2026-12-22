@@ -73,7 +73,7 @@ T['de'] = dict(
     f=dict(name='Name', name_e='Bitte geben Sie Ihren Namen ein.', mail='E-Mail', mail_e='Bitte geben Sie eine gültige E-Mail-Adresse ein.', tel='Telefon', opt='(optional)', thema='Themenbereich', thema_e='Bitte wählen Sie einen Themenbereich.', wahl='Auswählen',
         themen=['Baurecht', 'Mietrecht', 'WEG-Recht', 'Immobilien- und Grundstücksrecht', 'Immobilienkaufvertrag', 'Zwangsvollstreckungsrecht', 'Sonstiges'], sprache='Sprache', text='Nachricht', text_e='Bitte schildern Sie kurz Ihr Anliegen.',
         quelle='Wie sind Sie auf uns aufmerksam geworden?', quellen=QUELLEN, ds='Ich habe die <a href="/datenschutz.html">Datenschutzerklärung</a> zur Kenntnis genommen und bin mit der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage einverstanden.', ds_e='Bitte bestätigen Sie die Datenschutzerklärung.', senden='Anliegen absenden',
-        s1='Ihre Nachricht wird gesendet …', s2='Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns zeitnah bei Ihnen.', s3='Ihre Nachricht konnte nicht gesendet werden. Bitte rufen Sie uns an unter 030 7001 2509 oder schreiben Sie an office@zhdanov-kanzlei.de.'),
+        s1='Ihre Nachricht wird gesendet …', s2='Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns zeitnah bei Ihnen.', s3='Ihre Nachricht konnte nicht gesendet werden. Bitte rufen Sie uns an unter 030 7001 2509 oder schreiben Sie an office@zhdanov-kanzlei.de.', s4='Nachricht als E-Mail öffnen'),
     impressum='Impressum', datenschutz='Datenschutz', foto='Foto',
 )
 
@@ -126,7 +126,7 @@ T['en'] = dict(
     f=dict(name='Name', name_e='Please enter your name.', mail='Email', mail_e='Please enter a valid email address.', tel='Phone', opt='(optional)', thema='Topic', thema_e='Please choose a topic.', wahl='Select',
         themen=['Construction law', 'Tenancy law', 'Condominium law', 'Land and property law', 'Property purchase contracts', 'Enforcement law', 'Other'], sprache='Language', text='Message', text_e='Please describe your case briefly.',
         quelle='How did you hear about us?', quellen=['Prefer not to say', 'Google Maps', 'anwalt.de', 'Recommendation', 'LinkedIn', 'Another website or online platform', 'I have been a client before', 'Other'], ds='I have read the <a href="/datenschutz.html">privacy policy (in German)</a> and agree to my data being processed to handle my enquiry.', ds_e='Please confirm the privacy policy.', senden='Send message',
-        s1='Sending your message …', s2='Thank you! Your message has been sent. We will get back to you shortly.', s3='Your message could not be sent. Please call us on +49 30 7001 2509 or write to office@zhdanov-kanzlei.de.'),
+        s1='Sending your message …', s2='Thank you! Your message has been sent. We will get back to you shortly.', s3='Your message could not be sent. Please call us on +49 30 7001 2509 or write to office@zhdanov-kanzlei.de.', s4='Open your message as an email'),
     impressum='Legal notice (in German)', datenschutz='Privacy (in German)', foto='Photo',
 )
 
@@ -179,7 +179,7 @@ T['ru'] = dict(
     f=dict(name='Имя', name_e='Введите, пожалуйста, ваше имя.', mail='Эл. почта', mail_e='Введите, пожалуйста, действующий адрес электронной почты.', tel='Телефон', opt='(необязательно)', thema='Тема', thema_e='Выберите, пожалуйста, тему.', wahl='Выбрать',
         themen=['Строительное право', 'Арендное право', 'Право собственности на квартиры (WEG)', 'Земельные участки и недвижимость', 'Договор купли-продажи недвижимости', 'Принудительное исполнение', 'Другое'], sprache='Язык', text='Сообщение', text_e='Опишите, пожалуйста, кратко ваше дело.',
         quelle='Как вы о нас узнали?', quellen=['Не указывать', 'Google Maps', 'anwalt.de', 'Рекомендация', 'LinkedIn', 'Другой сайт или платформа', 'Обращение не первое', 'Другое'], ds='Мне известно содержание <a href="/datenschutz.html">политики конфиденциальности (на немецком)</a>, и я даю согласие на обработку моих данных для рассмотрения запроса.', ds_e='Подтвердите, пожалуйста, согласие с политикой конфиденциальности.', senden='Отправить',
-        s1='Отправляем ваше сообщение …', s2='Спасибо! Ваше сообщение отправлено. Мы скоро с вами свяжемся.', s3='Не удалось отправить сообщение. Позвоните нам: +49 30 7001 2509 или напишите на office@zhdanov-kanzlei.de.'),
+        s1='Отправляем ваше сообщение …', s2='Спасибо! Ваше сообщение отправлено. Мы скоро с вами свяжемся.', s3='Не удалось отправить сообщение. Позвоните нам: +49 30 7001 2509 или напишите на office@zhdanov-kanzlei.de.', s4='Открыть сообщение как письмо'),
     impressum='Impressum (на немецком)', datenschutz='Конфиденциальность (на немецком)', foto='Фото',
 )
 
@@ -232,6 +232,6 @@ T['pt'] = dict(
     f=dict(name='Nome', name_e='Introduza o seu nome.', mail='E-mail', mail_e='Introduza um endereço de e-mail válido.', tel='Telefone', opt='(opcional)', thema='Assunto', thema_e='Selecione um assunto.', wahl='Selecionar',
         themen=['Direito da construção', 'Direito do arrendamento', 'Direito de condomínio', 'Direito fundiário e imobiliário', 'Compra e venda de imóveis', 'Direito da execução', 'Outro'], sprache='Idioma', text='Mensagem', text_e='Descreva brevemente o seu caso.',
         quelle='Como soube de nós?', quellen=['Prefiro não indicar', 'Google Maps', 'anwalt.de', 'Recomendação', 'LinkedIn', 'Outro site ou plataforma online', 'Já fui cliente', 'Outro'], ds='Li a <a href="/datenschutz.html">política de privacidade (em alemão)</a> e aceito o tratamento dos meus dados para responder ao meu pedido.', ds_e='Confirme a política de privacidade.', senden='Enviar mensagem',
-        s1='A enviar a sua mensagem …', s2='Obrigado! A sua mensagem foi enviada. Entraremos em contacto em breve.', s3='Não foi possível enviar a mensagem. Ligue para +49 30 7001 2509 ou escreva para office@zhdanov-kanzlei.de.'),
+        s1='A enviar a sua mensagem …', s2='Obrigado! A sua mensagem foi enviada. Entraremos em contacto em breve.', s3='Não foi possível enviar a mensagem. Ligue para +49 30 7001 2509 ou escreva para office@zhdanov-kanzlei.de.', s4='Abrir a mensagem como e-mail'),
     impressum='Informação legal (em alemão)', datenschutz='Privacidade (em alemão)', foto='Foto',
 )
